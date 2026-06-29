@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZG9CSDZ9D1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZG9CSDZ9D1');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Savvy CEO — Build a Profitable Faceless YouTube Channel With AI</title>
+<meta name="description" content="AI Savvy CEO shows experienced professionals and business owners how to turn what they already know into a profitable, faceless YouTube channel using AI — no camera, no tech background. Watch the channel. Get the blueprint.">
+<link rel="canonical" href="https://aisavvyceo.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap"></noscript>
+<style>
+  :root {
+    --bg: #F5F3EE;
+    --bg-2: #ECEAE3;
+    --dark: #0E0E0E;
+    --dark-2: #1A1A1A;
+    --accent: #FF4D00;
+    --accent-2: #FFB800;
+    --accent-3: #00C9A7;
+    --text: #0E0E0E;
+    --muted: #6B6860;
+    --border: rgba(14,14,14,0.12);
+    --white: #FFFFFF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* NOISE TEXTURE OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.4;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 1.1rem 2.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+    background: rgba(245,243,238,0.92);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 1.15rem;
+    letter-spacing: -0.01em;
+    color: var(--dark);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .nav-logo-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: inline-block;
+    animation: blink 2s infinite;
+  }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+  .nav-links a { font-size: 13px; font-weight: 400; color: var(--muted); text-decoration: none; transition: color 0.2s; letter-spacing: 0.02em; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px; font-weight: 700;
+    padding: 10px 24px;
+    background: var(--accent);
+    color: var(--white) !important;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.2s;
+    letter-spacing: 0.03em;
+  }
+  .nav-cta:hover { background: #e03d00; transform: translateY(-1px); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    padding: 9rem 2.5rem 5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 28px; height: 2px;
+    background: var(--accent);
+  }
+  h1 {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: clamp(3rem, 5.5vw, 5rem);
+    line-height: 0.93;
+    letter-spacing: -0.03em;
+    color: var(--dark);
+    margin-bottom: 1.75rem;
+  }
+  h1 .highlight { color: var(--accent); }
+  h1 .highlight-2 { color: var(--accent-2); }
+  .hero-sub {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+    line-height: 1.75;
+  }
+  .hero-sub strong { color: var(--text); font-weight: 500; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 3rem; }
+  .btn-primary {
+    display: inline-block;
+    padding: 16px 36px;
+    background: var(--dark);
+    color: var(--white);
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.2s;
+    letter-spacing: 0.02em;
+  }
+  .btn-primary:hover { background: var(--accent); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(255,77,0,0.3); }
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 28px;
+    border: 1.5px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--dark); color: var(--dark); }
+  .btn-secondary svg { width: 16px; height: 16px; }
+  .hero-stats {
+    display: flex;
+    gap: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+  .hero-stat-num {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    color: var(--dark);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .hero-stat-label { font-size: 12px; color: var(--muted); }
+
+  /* HERO RIGHT — CHANNEL CARD */
+  .hero-right { position: relative; }
+  .hero-channel-card {
+    background: var(--dark);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 24px 24px 0px var(--accent);
+    position: relative;
+  }
+  .channel-header {
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .channel-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: white;
+    flex-shrink: 0;
+  }
+  .channel-name {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+  }
+  .channel-sub { font-size: 11px; color: rgba(255,255,255,0.4); }
+  .channel-yt-btn {
+    margin-left: auto;
+    background: #FF0000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 14px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Space Mono', monospace;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  /* YOUTUBE FACADE */
+  .video-featured {
+    position: relative;
+    background: #111;
+    aspect-ratio: 16/9;
+  }
+  .yt-facade {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    cursor: pointer; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    background: #111;
+  }
+  .yt-facade img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .yt-play-btn {
+    position: relative; z-index: 2;
+    width: 68px; height: 68px;
+    background: rgba(255,77,0,0.9);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  }
+  .yt-facade:hover .yt-play-btn { transform: scale(1.1); background: var(--accent); }
+  .yt-play-btn svg { width: 28px; height: 28px; fill: white; margin-left: 4px; }
+
+  .video-playlist {
+    padding: 1rem 1.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .playlist-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: rgba(255,255,255,0.3);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .playlist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-decoration: none;
+  }
+  .playlist-item:hover { background: rgba(255,255,255,0.1); }
+  .playlist-thumb {
+    width: 48px; height: 30px;
+    border-radius: 4px;
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: white;
+  }
+  .playlist-title { font-size: 12px; color: rgba(255,255,255,0.75); line-height: 1.4; flex: 1; }
+  .playlist-duration {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: rgba(255,255,255,0.3);
+    flex-shrink: 0;
+  }
+
+  /* TICKER */
+  .ticker-wrap {
+    background: var(--accent);
+    padding: 12px 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .ticker-track {
+    display: inline-flex;
+    gap: 0;
+    animation: ticker 25s linear infinite;
+  }
+  .ticker-item {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0 2rem;
+  }
+  .ticker-dot { color: rgba(255,255,255,0.4); padding: 0 0.5rem; }
+  @keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* SECTION STYLES */
+  .section { padding: 6rem 2.5rem; max-width: 1200px; margin: 0 auto; }
+  .section-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  h2 {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    color: var(--dark);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.25rem;
+  }
+  h2 em { font-style: italic; color: var(--accent); font-family: 'DM Sans', Arial, sans-serif; font-weight: 300; }
+  .lead { font-size: 1.05rem; color: var(--muted); max-width: 560px; margin-bottom: 3rem; line-height: 1.8; }
+
+  /* WHAT WE COVER */
+  .cover-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 3rem;
+  }
+  .cover-card {
+    background: var(--bg);
+    padding: 2.25rem 2rem;
+    transition: background 0.2s;
+  }
+  .cover-card:hover { background: var(--dark); }
+  .cover-card:hover .cover-title { color: white; }
+  .cover-card:hover .cover-desc { color: rgba(255,255,255,0.5); }
+  .cover-card:hover .cover-icon { background: rgba(255,255,255,0.1); }
+  .cover-icon {
+    width: 48px; height: 48px;
+    border-radius: 10px;
+    background: rgba(255,77,0,0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 1.25rem;
+    transition: all 0.2s;
+  }
+  .cover-title {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--dark);
+    margin-bottom: 0.5rem;
+    transition: color 0.2s;
+  }
+  .cover-desc { font-size: 13px; color: var(--muted); line-height: 1.7; transition: color 0.2s; }
+
+  /* DARK SECTION */
+  .dark-section {
+    background: var(--dark);
+    color: white;
+    padding: 6rem 0;
+  }
+  .dark-section-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+  }
+  .dark-section h2 { color: white; }
+  .dark-section .lead { color: rgba(255,255,255,0.5); }
+  .dark-section .section-label { color: var(--accent-2); }
+
+  /* COURSE CARDS */
+  .course-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
+  .course-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 2.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  .course-card:hover { border-color: rgba(255,77,0,0.4); }
+  .course-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  }
+  .course-card.coming::before { background: linear-gradient(90deg, var(--accent-3), #0099ff); }
+  .course-badge {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 3px;
+    background: rgba(255,77,0,0.15);
+    color: var(--accent);
+    margin-bottom: 1.25rem;
+  }
+  .course-card.coming .course-badge {
+    background: rgba(0,201,167,0.12);
+    color: var(--accent-3);
+  }
+  .course-title {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: white;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+  }
+  .course-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; margin-bottom: 1.5rem; }
+  .course-includes { margin-bottom: 2rem; }
+  .course-include {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 8px;
+  }
+  .course-include::before { content: '→'; color: var(--accent); flex-shrink: 0; font-weight: 700; }
+  .course-card.coming .course-include::before { color: var(--accent-3); }
+  .price-row { display: flex; align-items: baseline; gap: 12px; margin-bottom: 1.5rem; }
+  .price-main {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 2.75rem;
+    color: white;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+  .price-label { font-size: 13px; color: rgba(255,255,255,0.35); }
+  .btn-course {
+    display: block;
+    text-align: center;
+    padding: 14px 28px;
+    background: var(--accent);
+    color: white;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+    letter-spacing: 0.04em;
+    transition: all 0.2s;
+  }
+  .btn-course:hover { background: #e03d00; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(255,77,0,0.4); }
+  .btn-course.coming-btn {
+    background: rgba(255,255,255,0.07);
+    color: rgba(255,255,255,0.5);
+    cursor: default;
+    pointer-events: none;
+  }
+
+  /* VIDEO GRID */
+  .videos-section { background: var(--bg-2); padding: 6rem 0; }
+  .videos-inner { max-width: 1200px; margin: 0 auto; padding: 0 2.5rem; }
+  .videos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .video-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+    transition: all 0.25s;
+    text-decoration: none;
+    display: block;
+  }
+  .video-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+  .video-thumb {
+    position: relative;
+    aspect-ratio: 16/9;
+    background: var(--dark);
+    overflow: hidden;
+  }
+  .video-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .play-btn {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.28);
+    transition: background 0.2s;
+  }
+  .play-btn::after {
+    content: '';
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.92);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FF4D00'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 26px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    transition: transform 0.2s, background-color 0.2s;
+  }
+  .video-card:hover .play-btn { background: rgba(0,0,0,0.45); }
+  .video-card:hover .play-btn::after { background-color: #fff; transform: scale(1.08); }
+  .video-info { padding: 1rem 1.25rem 1.25rem; }
+  .video-category {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .video-title { font-size: 14px; font-weight: 500; color: var(--dark); line-height: 1.45; }
+
+  /* NEWSLETTER */
+  .newsletter-section {
+    background: var(--accent);
+    padding: 5rem 2.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .newsletter-section::before {
+    content: 'AI';
+    position: absolute;
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 28rem;
+    color: rgba(255,255,255,0.06);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    letter-spacing: -0.05em;
+    line-height: 1;
+  }
+  .newsletter-inner { max-width: 600px; margin: 0 auto; position: relative; z-index: 1; }
+  .newsletter-section h2 { color: white; margin-bottom: 1rem; }
+  .newsletter-section p { color: rgba(255,255,255,0.75); margin-bottom: 2rem; }
+  .newsletter-form { display: flex; gap: 10px; max-width: 480px; margin: 0 auto; }
+  .newsletter-form-kit { max-width: 540px; margin: 0 auto; }
+  .newsletter-input {
+    flex: 1;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: 'DM Sans', Arial, sans-serif;
+    outline: none;
+    background: white;
+    color: var(--dark);
+  }
+  .newsletter-btn {
+    padding: 14px 24px;
+    background: var(--dark);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    letter-spacing: 0.03em;
+    transition: background 0.2s;
+  }
+  .newsletter-btn:hover { background: #222; }
+  .newsletter-note { font-size: 12px; color: rgba(255,255,255,0.55); margin-top: 1rem; }
+
+  /* TOOLS SECTION */
+  .tools-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+  .tool-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.2s;
+    text-decoration: none;
+    display: block;
+  }
+  .tool-card:hover { border-color: var(--accent); box-shadow: 0 4px 20px rgba(255,77,0,0.1); transform: translateY(-2px); }
+  .tool-emoji { font-size: 28px; margin-bottom: 0.75rem; display: block; }
+  .tool-name { font-family: 'Syne', Arial, sans-serif; font-weight: 700; font-size: 15px; color: var(--dark); margin-bottom: 4px; }
+  .tool-desc { font-size: 12px; color: var(--muted); line-height: 1.6; margin-bottom: 10px; }
+  .tool-cta { font-size: 11px; font-weight: 500; color: var(--accent); }
+
+  /* TESTIMONIALS */
+  .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .testi-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.75rem;
+    position: relative;
+  }
+  .testi-quote { font-size: 3rem; color: var(--accent); font-family: 'Syne', Arial, sans-serif; line-height: 1; margin-bottom: 0.5rem; opacity: 0.3; }
+  .testi-text { font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 1.25rem; font-style: italic; }
+  .testi-name { font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; color: var(--dark); }
+  .testi-handle { font-size: 12px; color: var(--muted); }
+  .testi-handle a { color: var(--accent); text-decoration: none; }
+  .testi-handle a:hover { text-decoration: underline; }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark-2);
+    padding: 4rem 2.5rem 2rem;
+    color: rgba(255,255,255,0.5);
+  }
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 4rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 2rem;
+  }
+  .footer-logo {
+    font-family: 'Syne', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: white;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+  }
+  .footer-logo span { color: var(--accent); }
+  .footer-desc { font-size: 13px; line-height: 1.75; max-width: 300px; margin-bottom: 1.5rem; }
+  .footer-social { display: flex; gap: 10px; }
+  .footer-social a {
+    width: 34px; height: 34px;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.06);
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s;
+    font-family: 'Space Mono', monospace;
+  }
+  .footer-social a:hover { background: var(--accent); color: white; }
+  .footer-heading { font-family: 'Syne', Arial, sans-serif; font-weight: 700; font-size: 13px; color: white; margin-bottom: 1rem; }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 8px; }
+  .footer-links a { font-size: 13px; color: rgba(255,255,255,0.4); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: white; }
+  .footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .footer-bottom a { color: rgba(255,255,255,0.3); text-decoration: none; }
+  .footer-bottom a:hover { color: rgba(255,255,255,0.6); }
+
+  /* DIVIDER */
+  .divider { border: none; border-top: 1px solid var(--border); }
+
+  /* ANIMATIONS */
+  .fade-in { opacity: 0; transform: translateY(20px); animation: fadeUp 0.6s forwards; }
+  .fade-in-1 { animation-delay: 0.1s; }
+  .fade-in-2 { animation-delay: 0.2s; }
+  .fade-in-3 { animation-delay: 0.35s; }
+  .fade-in-4 { animation-delay: 0.5s; }
+  @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links li:not(:last-child) { display: none; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4rem); }
+    .hero { grid-template-columns: 1fr; gap: 3rem; padding: 8rem 1.5rem 4rem; }
+    .hero-right { display: none; }
+    .hero-stats { gap: 1.5rem; }
+    .hero-stat-num { font-size: 1.6rem; }
+    .section { padding: 4rem 1.5rem; }
+    .cover-grid { grid-template-columns: 1fr 1fr; gap: 1px; }
+    .course-grid { grid-template-columns: 1fr; }
+    .videos-grid { grid-template-columns: 1fr 1fr; }
+    .tools-grid { grid-template-columns: 1fr 1fr; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+    .newsletter-form { flex-direction: column; }
+  }
+  @media (max-width: 600px) {
+    nav { padding: 0.85rem 1.25rem; }
+    .nav-logo { font-size: 1rem; }
+    .nav-cta { padding: 8px 16px; font-size: 11px; }
+    h1 { font-size: clamp(2rem, 9vw, 3rem); }
+    h2 { font-size: clamp(1.6rem, 7vw, 2.25rem); }
+    .hero { padding: 7rem 1.25rem 3rem; }
+    .hero-ctas { flex-direction: column; width: 100%; }
+    .btn-primary { text-align: center; width: 100%; }
+    .btn-secondary { justify-content: center; width: 100%; }
+    .cover-grid { grid-template-columns: 1fr; }
+    .videos-grid { grid-template-columns: 1fr; }
+    .tools-grid { grid-template-columns: 1fr; }
+    .section { padding: 3.5rem 1.25rem; }
+    .newsletter-section { padding: 3.5rem 1.25rem; }
+    .newsletter-section::before { font-size: 12rem; }
+    footer { padding: 3rem 1.25rem 1.5rem; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo">
+    <span class="nav-logo-dot"></span>
+    AI Savvy CEO
+  </a>
+  <ul class="nav-links">
+    <li><a href="#channel">Channel</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="#newsletter">Newsletter</a></li>
+    <li><a href="#courses" class="nav-cta">Get the Course →</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section style="background: var(--bg);">
+  <div class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow fade-in fade-in-1">Faceless YouTube, Powered by AI</div>
+      <h1 class="fade-in fade-in-2">
+        Make Real<br>
+        Money With<br>
+        <span class="highlight">AI.</span> Today.
+      </h1>
+      <p class="hero-sub fade-in fade-in-3">
+        AI Savvy CEO is for people who want to start a YouTube channel but <strong>don't want to be on camera.</strong> Learn to build a faceless, AI-powered channel that earns — whatever your background, no tech skills required.
+      </p>
+      <div class="hero-ctas fade-in fade-in-4">
+        <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener" class="btn-primary">▶ Watch the Channel</a>
+        <a href="#courses" class="btn-secondary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          See Courses
+        </a>
+      </div>
+      <div class="hero-stats fade-in fade-in-4">
+        <div>
+          <div class="hero-stat-num">100%</div>
+          <div class="hero-stat-label">AI-powered workflow</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">3</div>
+          <div class="hero-stat-label">Coaching tiers available</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">$0</div>
+          <div class="hero-stat-label">Camera required</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO CHANNEL CARD -->
+    <div class="hero-right fade-in fade-in-3">
+      <div class="hero-channel-card">
+        <div class="channel-header">
+          <div class="channel-avatar">AI</div>
+          <div>
+            <div class="channel-name">AI Savvy CEO</div>
+            <div class="channel-sub">Make money with AI — no fluff</div>
+          </div>
+          <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener" class="channel-yt-btn">SUBSCRIBE</a>
+        </div>
+        <div class="video-featured">
+          <div class="yt-facade" data-src="https://www.youtube.com/embed/Fa7svbzcFTY" onclick="loadYT(this)" title="Watch AI Savvy CEO on YouTube">
+            <img src="https://i.ytimg.com/vi/Fa7svbzcFTY/hqdefault.jpg" alt="AI Savvy CEO Channel" width="480" height="270" loading="lazy">
+            <div class="yt-play-btn">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="video-playlist">
+          <div class="playlist-label">Up Next on the Channel</div>
+          <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener" class="playlist-item">
+            <div class="playlist-thumb">▶</div>
+            <div class="playlist-title">How to Start a Faceless YouTube Channel with AI in 2026</div>
+            <div class="playlist-duration">12:34</div>
+          </a>
+          <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener" class="playlist-item">
+            <div class="playlist-thumb">▶</div>
+            <div class="playlist-title">5 AI Tools That Actually Make You Money (Tested)</div>
+            <div class="playlist-duration">9:18</div>
+          </a>
+          <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener" class="playlist-item">
+            <div class="playlist-thumb">▶</div>
+            <div class="playlist-title">How a 25-Year Finance Pro Built a Faceless AI Channel</div>
+            <div class="playlist-duration">15:02</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item">AI YouTube Channels</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Faceless Video</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Expertise Into Income</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">AI Automation</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Digital Income</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">AI Avatar Channels</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">HeyGen</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">vidIQ</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">YouTube Monetization</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Proof Over Hype</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">AI YouTube Channels</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Faceless Video</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Expertise Into Income</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">AI Automation</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Digital Income</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">AI Avatar Channels</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">HeyGen</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">vidIQ</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">YouTube Monetization</span><span class="ticker-dot">✦</span>
+    <span class="ticker-item">Proof Over Hype</span><span class="ticker-dot">✦</span>
+  </div>
+</div>
+
+<!-- WHAT WE COVER -->
+<div class="section" id="channel">
+  <div class="section-label">What the channel covers</div>
+  <h2>AI tools. Real income.<br><em>No camera needed.</em></h2>
+  <p class="lead">Every video on AI Savvy CEO is built around one question: how can you use AI right now to make more money? Here's what we dig into.</p>
+  <div class="cover-grid">
+    <div class="cover-card">
+      <div class="cover-icon">🎬</div>
+      <div class="cover-title">AI YouTube Channels</div>
+      <div class="cover-desc">Build a faceless, AI-powered YouTube channel from scratch — no camera, no crew, no prior experience.</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-icon">🤖</div>
+      <div class="cover-title">AI Automation</div>
+      <div class="cover-desc">Automate your content creation, scheduling, thumbnails, and scripts using the best AI tools available in 2026.</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-icon">💸</div>
+      <div class="cover-title">Monetization Strategy</div>
+      <div class="cover-desc">AdSense, affiliate marketing, digital products, sponsorships — how to stack multiple income streams from one channel.</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-icon">🧠</div>
+      <div class="cover-title">AI Tool Reviews</div>
+      <div class="cover-desc">Honest breakdowns of what actually works — HeyGen, vidIQ, Submagic, ElevenLabs, and more tested in real workflows.</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-icon">📈</div>
+      <div class="cover-title">Growth &amp; SEO</div>
+      <div class="cover-desc">YouTube SEO, thumbnail strategy, algorithm insights, and how to grow a channel fast in competitive niches.</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-icon">🚀</div>
+      <div class="cover-title">Business with AI</div>
+      <div class="cover-desc">Beyond YouTube — how CEOs and entrepreneurs are using AI to cut costs, scale faster, and outcompete bigger teams.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- VIDEOS -->
+<div class="videos-section" id="videos">
+  <div class="videos-inner">
+    <div class="section-label">Latest from the channel</div>
+    <h2>Fresh videos. <em>Real strategies.</em></h2>
+    <p class="lead">New videos drop weekly. Subscribe so you never miss an AI money-making breakdown.</p>
+    <div class="videos-grid">
+      <a href="https://youtu.be/wSYws0YWeQc" target="_blank" rel="noopener" class="video-card">
+        <div class="video-thumb">
+          <img src="https://img.youtube.com/vi/wSYws0YWeQc/hqdefault.jpg" alt="This AI Strategy Made Me $57,000 in One Month">
+          <div class="play-btn"></div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Case Study</div>
+          <div class="video-title">This AI Strategy Made Me $57,000 in One Month</div>
+        </div>
+      </a>
+      <a href="https://youtu.be/HqYkuLZry7g" target="_blank" rel="noopener" class="video-card">
+        <div class="video-thumb">
+          <img src="https://img.youtube.com/vi/HqYkuLZry7g/hqdefault.jpg" alt="5 AI Tools That Paid Me This Month — Honest Results">
+          <div class="play-btn"></div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Money Tools</div>
+          <div class="video-title">5 AI Tools That Paid Me This Month — Honest Results</div>
+        </div>
+      </a>
+      <a href="https://youtu.be/VF0sdfjAVWM" target="_blank" rel="noopener" class="video-card">
+        <div class="video-thumb">
+          <img src="https://img.youtube.com/vi/VF0sdfjAVWM/hqdefault.jpg" alt="Loan Officers: This AI YouTube Pivot Made Me More Than My $1.6M Year">
+          <div class="play-btn"></div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Featured Story</div>
+          <div class="video-title">Loan Officers: This AI YouTube Pivot Made Me More Than My $1.6M Year</div>
+        </div>
+      </a>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener" class="btn-primary">See All Videos on YouTube →</a>
+    </div>
+  </div>
+</div>
+
+<!-- COURSES -->
+<div class="dark-section" id="courses">
+  <div class="dark-section-inner">
+    <div class="section-label">Learn from someone who's done it</div>
+    <h2>Stop watching.<br><em>Start earning.</em></h2>
+    <p class="lead">Our flagship course is built on a system that generated $57,053 in its first monetized month. Not theory — a documented, working playbook you can follow step by step.</p>
+
+    <div class="course-grid">
+      <div class="course-card">
+        <div class="course-badge">Now Available</div>
+        <div class="course-title">How to Create a YouTube Channel with AI &amp; Make Money</div>
+        <div class="course-desc">The complete A-to-Z system for launching a profitable, faceless AI YouTube channel — even if you've never made a video in your life.</div>
+        <div class="course-includes">
+          <div class="course-include">Full step-by-step channel setup using AI avatar technology</div>
+          <div class="course-include">The exact AI tool stack to produce videos in under an hour</div>
+          <div class="course-include">YouTube SEO and growth strategy to get found fast</div>
+          <div class="course-include">Monetization: AdSense, affiliate, digital products</div>
+          <div class="course-include">Real workflows — not theory, actual production systems</div>
+        </div>
+        <div class="price-row">
+          <div class="price-main">$497</div>
+          <div class="price-label">self-paced · from $497</div>
+        </div>
+        <a href="/ai-channel-blueprint/" class="btn-course">See All Options + Pricing →</a>
+      </div>
+
+      <div class="course-card coming">
+        <div class="course-badge">Coming Soon</div>
+        <div class="course-title">AI Business Automation: Scale Without Hiring</div>
+        <div class="course-desc">The next AI Savvy CEO course — how to use AI agents, automation tools, and workflows to run a growing online business without adding headcount. Join the waitlist for early access and founding member pricing.</div>
+        <div class="course-includes">
+          <div class="course-include">AI agents that handle customer service, email, and scheduling</div>
+          <div class="course-include">Full workflow automation using Make.com and Zapier</div>
+          <div class="course-include">How to run a 6-figure business on 5 hours a week</div>
+          <div class="course-include">Founding member pricing for waitlist subscribers</div>
+        </div>
+        <div class="price-row">
+          <div class="price-main" style="color:var(--accent-3);">TBA</div>
+          <div class="price-label">join waitlist for founding pricing</div>
+        </div>
+        <a href="#newsletter" class="btn-course coming-btn">Join the Waitlist →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOOLS -->
+<div class="section" id="tools">
+  <div class="section-label">The AI stack behind the channel</div>
+  <h2>Tools we actually <em>use.</em></h2>
+  <p class="lead">Every tool below is part of the real workflow that powers this channel. No fluff, no paid placements — just what works.</p>
+  <div class="tools-grid">
+    <a href="https://www.heygen.com/?sid=rewardful&utm_content=creator&utm_medium=influencera&via=timothy-george" target="_blank" rel="sponsored noopener" class="tool-card">
+      <span class="tool-emoji">🎭</span>
+      <div class="tool-name">HeyGen</div>
+      <div class="tool-desc">AI avatar video creation. Make professional videos with a digital presenter — no camera needed.</div>
+      <div class="tool-cta">Try free →</div>
+    </a>
+    <a href="https://vidiq.com/TimTalksFinance/" target="_blank" rel="sponsored noopener" class="tool-card">
+      <span class="tool-emoji">📊</span>
+      <div class="tool-name">vidIQ</div>
+      <div class="tool-desc">YouTube research, keyword tracking, and competitor analysis to find winning video topics.</div>
+      <div class="tool-cta">Try free →</div>
+    </a>
+    <a href="https://submagic.co/?via=timothy12" target="_blank" rel="sponsored noopener" class="tool-card">
+      <span class="tool-emoji">✏️</span>
+      <div class="tool-name">Submagic</div>
+      <div class="tool-desc">AI captions, auto-cuts, and Shorts creation. Turns long videos into short-form gold in minutes.</div>
+      <div class="tool-cta">Try free →</div>
+    </a>
+    <a href="https://capcutaffiliateprogram.pxf.io/NGzd5v" target="_blank" rel="sponsored noopener" class="tool-card">
+      <span class="tool-emoji">🎬</span>
+      <div class="tool-name">CapCut</div>
+      <div class="tool-desc">Free AI video editor for trimming, music, and polish before publishing any HeyGen render.</div>
+      <div class="tool-cta">Try free →</div>
+    </a>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div style="background: var(--bg-2); padding: 6rem 0;">
+  <div style="max-width:1200px; margin:0 auto; padding: 0 2.5rem;">
+    <div class="section-label">What students are saying</div>
+    <h2>Real results from <em>real students.</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <div class="testi-text">I want out of the mortgage business — but to walk away I figured I needed to replace around $500,000 a year. I thought hitting 1,000 subscribers and monetization was the only path there. Then Tim showed me the affiliate side, and I realized I could get there with a fraction of the subscribers I figured I'd need. I'm already way past that point. If you want videos done fast and accurate — without the AI slop — this course is the real deal.</div>
+        <div class="testi-name">Steve Copus</div>
+        <div class="testi-handle">Mortgage Pro · <a href="https://www.youtube.com/@SmartMoneySteve2025" target="_blank" rel="noopener">@SmartMoneySteve2025</a> · <a href="https://www.youtube.com/@CryptoCornerWithSteve" target="_blank" rel="noopener">@CryptoCornerWithSteve</a></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <div class="testi-text">I came in knowing nothing — no editing, no clue what b-roll, Remotion, or rendering even were. I figured I'd just point my iPhone and post. Tim's course taught me the whole workflow: script, research, recording, editing with b-roll, all of it. Two weeks in and I finally feel empowered to make my own money and get out of the car business. Totally worth it after the other courses I tried.</div>
+        <div class="testi-name">Joey Fontenot</div>
+        <div class="testi-handle">How to Buy a Car · <a href="https://www.youtube.com/@howtobuyacarJoey" target="_blank" rel="noopener">@howtobuyacarJoey</a></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <div class="testi-text">Thank you for showing me how to do this, Tim! I can't believe I'm almost monetized — and I'm already planning my second channel. I'll be back to upgrade so I can get even better at this. Hola from Mexico!</div>
+        <div class="testi-name">Brenda Osorio</div>
+        <div class="testi-handle">Based in Mexico · <a href="https://www.youtube.com/@As%C3%ADSeHablaMx" target="_blank" rel="noopener">@AsíSeHablaMx</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<div class="newsletter-section" id="newsletter">
+  <div class="newsletter-inner">
+    <div class="section-label" style="color:rgba(255,255,255,0.6);">Free weekly newsletter</div>
+    <h2>AI Money Moves.<br>Every Week.</h2>
+    <p>The newest AI tools, income strategies, and YouTube growth tips — delivered to your inbox every week. Free forever.</p>
+    <div class="newsletter-form-kit">
+      <script async data-uid="902dba242c" src="https://ai-savvy-ceo.kit.com/902dba242c/index.js"></script>
+    </div>
+    <div class="newsletter-note">No spam. No hype. Unsubscribe anytime.</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">AI Savvy <span>CEO</span></div>
+      <div class="footer-desc">The YouTube channel and course platform for anyone who wants to build real income streams using AI — without ever showing their face or quitting their day job.</div>
+      <div class="footer-social">
+        <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener">YT</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="#channel">The Channel</a></li>
+        <li><a href="#videos">Latest Videos</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#tools">AI Tools</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Legal</div>
+      <ul class="footer-links">
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Service</a></li>
+        <li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li>
+        <li><a href="/cookie-policy/">Cookie Policy</a></li>
+      </ul>
+      <div style="margin-top: 1.5rem;">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-links">
+          <li><a href="mailto:ceo@aisavvyceo.io">ceo@aisavvyceo.io</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 AI Savvy CEO. All rights reserved. For educational purposes only — not financial advice.</p>
+    <p>
+      <a href="/privacy-policy/">Privacy</a> ·
+      <a href="/terms/">Terms</a> ·
+      <a href="/affiliate-disclosure/">Affiliates</a> ·
+      <a href="/cookie-policy/">Cookies</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+function loadYT(el) {
+  var src = el.getAttribute('data-src');
+  var iframe = document.createElement('iframe');
+  iframe.src = src + '&autoplay=1';
+  iframe.title = el.getAttribute('title') || 'YouTube video';
+  iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  iframe.allowFullscreen = true;
+  iframe.style.cssText = 'position:absolute;top:0;left:0;width:100%;height:100%;border:none;';
+  el.parentNode.style.position = 'relative';
+  el.parentNode.replaceChild(iframe, el);
+}
+</script>
+</body>
+</html>

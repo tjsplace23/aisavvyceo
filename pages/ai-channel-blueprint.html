@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZG9CSDZ9D1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZG9CSDZ9D1');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AI Channel Blueprint — Build a Profitable YouTube Channel Without a Camera</title>
+<meta name="description" content="Learn the exact system that generated $57,053 in month one from a faceless AI YouTube channel — $9,835 in ad revenue plus $47,218 in affiliates. Three tiers: $497 self-paced, $2,497 done-with-you, or $4,997 done-for-you.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Light theme — variable names kept stable so inline styles still resolve */
+  --dark: #F5F3EE;        /* page background (was near-black) */
+  --dark-2: #ECEAE3;      /* secondary surface (cards/sections) */
+  --dark-3: #FFFFFF;      /* elevated surface (featured card) */
+  --amber: #FF4D00;       /* primary accent (orange) */
+  --amber-light: #FF6A24; /* accent hover */
+  --amber-dim: rgba(255,77,0,0.08);
+  --cream: #0E0E0E;       /* main text on light bg */
+  --cream-dim: #6B6860;   /* muted body text */
+  --white: #0E0E0E;       /* strong heading text (now dark on light) */
+  --border: rgba(14,14,14,0.12);
+  --border-amber: rgba(255,77,0,0.35);
+  --accent-2: #FFB800;    /* gold (for variety) */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--dark);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+/* GRAIN */
+body::after {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 999; opacity: 0.5;
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 1.1rem 3rem;
+  display: flex; justify-content: space-between; align-items: center;
+  background: rgba(245,243,238,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-brand {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px; font-weight: 700;
+  color: var(--amber);
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.nav-cta {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px; font-weight: 700;
+  padding: 10px 24px;
+  background: var(--amber);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 3px;
+  letter-spacing: 0.05em;
+  transition: all 0.2s;
+}
+.nav-cta:hover { background: var(--amber-light); }
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  text-align: center;
+  padding: 10rem 2rem 6rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 800px; height: 800px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,77,0,0.07) 0%, transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.hero-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px; font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--amber);
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeUp 0.6s 0.1s forwards;
+}
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  max-width: 900px;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  animation: fadeUp 0.7s 0.2s forwards;
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--amber);
+}
+.hero-sub {
+  font-size: 1.15rem;
+  color: var(--cream-dim);
+  max-width: 580px;
+  margin: 0 auto 3rem;
+  line-height: 1.8;
+  opacity: 0;
+  animation: fadeUp 0.7s 0.35s forwards;
+}
+.hero-sub strong { color: var(--cream); font-weight: 500; }
+.hero-proof {
+  display: flex; gap: 3rem; justify-content: center;
+  margin-bottom: 3.5rem;
+  opacity: 0;
+  animation: fadeUp 0.7s 0.5s forwards;
+  flex-wrap: wrap;
+}
+.proof-item { text-align: center; }
+.proof-num {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 2.75rem;
+  color: var(--amber);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.proof-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: var(--cream-dim);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+.hero-ctas {
+  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 0.7s 0.6s forwards;
+}
+.btn-hero {
+  display: inline-block;
+  padding: 18px 42px;
+  background: var(--amber);
+  color: #fff;
+  font-family: 'Space Mono', monospace;
+  font-size: 13px; font-weight: 700;
+  text-decoration: none;
+  border-radius: 3px;
+  letter-spacing: 0.05em;
+  transition: all 0.25s;
+}
+.btn-hero:hover { background: var(--amber-light); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(255,77,0,0.3); }
+.btn-ghost {
+  display: inline-block;
+  padding: 18px 36px;
+  border: 1px solid var(--border-amber);
+  color: var(--amber);
+  font-family: 'Space Mono', monospace;
+  font-size: 13px; font-weight: 700;
+  text-decoration: none;
+  border-radius: 3px;
+  letter-spacing: 0.05em;
+  transition: all 0.25s;
+}
+.btn-ghost:hover { background: var(--amber-dim); }
+
+/* DIVIDER */
+.amber-line { width: 60px; height: 2px; background: var(--amber); margin: 0 auto; }
+
+/* INCOME BAR */
+.income-section {
+  background: var(--dark-2);
+  padding: 5rem 2rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.income-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px; letter-spacing: 0.25em;
+  color: var(--amber); text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.income-statement {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  color: var(--white);
+  max-width: 800px;
+  margin: 0 auto 1rem;
+  line-height: 1.3;
+}
+.income-statement em { color: var(--amber); font-style: italic; }
+.income-sub { font-size: 14px; color: var(--cream-dim); max-width: 500px; margin: 0 auto; }
+
+/* SECTION */
+.section { padding: 6rem 2rem; max-width: 1100px; margin: 0 auto; }
+.section-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px; font-weight: 700;
+  letter-spacing: 0.25em; text-transform: uppercase;
+  color: var(--amber); margin-bottom: 1.25rem;
+}
+h2 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  color: var(--white);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+h2 em { font-style: italic; color: var(--amber); }
+.lead {
+  font-size: 1.05rem;
+  color: var(--cream-dim);
+  max-width: 600px;
+  line-height: 1.85;
+  margin-bottom: 3rem;
+}
+
+/* FOR WHO */
+.for-who-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 2.5rem;
+}
+.for-card {
+  background: var(--dark-2);
+  padding: 2rem 2.25rem;
+  transition: background 0.2s;
+}
+.for-card:hover { background: var(--dark-3); }
+.for-icon { font-size: 24px; margin-bottom: 0.75rem; }
+.for-title { font-family: 'Syne', sans-serif; font-size: 1.15rem; color: var(--white); margin-bottom: 0.4rem; }
+.for-desc { font-size: 13px; color: var(--cream-dim); line-height: 1.7; }
+
+/* STORY */
+.story-section {
+  background: var(--dark-2);
+  padding: 6rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.story-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+.story-inner p {
+  font-size: 1.05rem;
+  color: var(--cream-dim);
+  line-height: 1.9;
+  margin-bottom: 1.5rem;
+}
+.story-inner p strong { color: var(--cream); font-weight: 500; }
+.story-inner p em { color: var(--amber); font-style: italic; }
+.pull-quote {
+  border-left: 3px solid var(--amber);
+  padding: 1.25rem 2rem;
+  margin: 2.5rem 0;
+  background: var(--amber-dim);
+  border-radius: 0 6px 6px 0;
+}
+.pull-quote p {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.35rem !important;
+  color: var(--white) !important;
+  font-style: italic;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+}
+
+/* MODULES */
+.modules-grid { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-top: 2.5rem; }
+.module-row {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  background: var(--dark-2);
+  transition: background 0.2s;
+}
+.module-row:hover { background: var(--dark-3); }
+.module-num {
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 2rem 1rem;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 2.5rem;
+  color: var(--amber);
+  opacity: 0.35;
+  line-height: 1;
+  border-right: 1px solid var(--border);
+}
+.module-content { padding: 1.75rem 2rem; }
+.module-title { font-family: 'Syne', sans-serif; font-size: 1.2rem; color: var(--white); margin-bottom: 0.4rem; }
+.module-desc { font-size: 13px; color: var(--cream-dim); line-height: 1.7; }
+.module-items { margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 6px; }
+.module-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  padding: 3px 10px;
+  border: 1px solid var(--border-amber);
+  color: var(--amber);
+  border-radius: 20px;
+}
+
+/* PRICING */
+.pricing-section {
+  background: var(--dark-2);
+  padding: 7rem 2rem;
+  border-top: 1px solid var(--border);
+}
+.pricing-inner { max-width: 1000px; margin: 0 auto; }
+.pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
+.price-card {
+  background: var(--dark);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 3rem 2.5rem;
+  position: relative;
+  transition: border-color 0.2s;
+}
+.price-card:hover { border-color: var(--border-amber); }
+.price-card.featured {
+  border-color: var(--amber);
+  background: var(--dark-3);
+}
+.featured-badge {
+  position: absolute;
+  top: -14px; left: 50%;
+  transform: translateX(-50%);
+  background: var(--amber);
+  color: #fff;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px; font-weight: 700;
+  padding: 5px 18px;
+  border-radius: 20px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.price-tier {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px; letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 0.75rem;
+}
+.price-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.6rem; font-weight: 800;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.price-desc { font-size: 13px; color: var(--cream-dim); line-height: 1.7; margin-bottom: 2rem; }
+.price-amount {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 4rem;
+  color: var(--amber);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+.price-note { font-size: 12px; color: var(--cream-dim); margin-bottom: 2.5rem; font-family: 'Space Mono', monospace; }
+.price-includes { margin-bottom: 2.5rem; }
+.price-item {
+  display: flex; align-items: flex-start; gap: 12px;
+  font-size: 14px; color: var(--cream-dim);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.5;
+}
+.price-item:last-child { border-bottom: none; }
+.price-check { color: var(--amber); flex-shrink: 0; font-weight: 700; margin-top: 2px; }
+.btn-enroll {
+  display: block;
+  text-align: center;
+  padding: 17px 28px;
+  background: var(--amber);
+  color: #fff;
+  font-family: 'Space Mono', monospace;
+  font-size: 13px; font-weight: 700;
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  transition: all 0.2s;
+}
+.btn-enroll:hover { background: var(--amber-light); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(255,77,0,0.3); }
+.btn-enroll-ghost {
+  display: block;
+  text-align: center;
+  padding: 17px 28px;
+  border: 1px solid var(--border-amber);
+  color: var(--amber);
+  font-family: 'Space Mono', monospace;
+  font-size: 13px; font-weight: 700;
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  transition: all 0.2s;
+}
+.btn-enroll-ghost:hover { background: var(--amber-dim); }
+.guarantee {
+  text-align: center;
+  margin-top: 3rem;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.guarantee-title { font-family: 'Syne', sans-serif; font-size: 1.25rem; color: var(--white); margin-bottom: 0.5rem; }
+.guarantee p { font-size: 13px; color: var(--cream-dim); line-height: 1.7; }
+
+/* TESTIMONIALS */
+.testi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
+.testi-card {
+  background: var(--dark-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 2rem;
+}
+.testi-text {
+  font-family: 'Syne', sans-serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--white);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--amber-dim);
+  border: 1px solid var(--border-amber);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  color: var(--amber);
+  font-size: 15px;
+  flex-shrink: 0;
+}
+.testi-name { font-size: 14px; font-weight: 500; color: var(--cream); }
+.testi-detail { font-family: 'Space Mono', monospace; font-size: 10px; color: var(--cream-dim); margin-top: 2px; }
+
+/* FAQ */
+.faq-list { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.faq-item { background: var(--dark-2); }
+.faq-q {
+  width: 100%; text-align: left;
+  padding: 1.5rem 2rem;
+  background: none; border: none; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px; font-weight: 500;
+  color: var(--white);
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 1rem;
+  transition: color 0.2s;
+}
+.faq-q:hover { color: var(--amber); }
+.faq-q .arrow { font-size: 18px; color: var(--amber); transition: transform 0.25s; flex-shrink: 0; }
+.faq-a {
+  max-height: 0; overflow: hidden;
+  transition: max-height 0.35s ease;
+  font-size: 14px; color: var(--cream-dim);
+  line-height: 1.8;
+}
+.faq-a-inner { padding: 0 2rem 1.5rem; border-top: 1px solid var(--border); padding-top: 1.25rem; }
+.faq-item.open .faq-a { max-height: 400px; }
+.faq-item.open .arrow { transform: rotate(45deg); }
+
+/* FINAL CTA */
+.final-cta {
+  background: var(--dark-2);
+  padding: 7rem 2rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.final-cta::before {
+  content: '$57,053';
+  position: absolute;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 20rem;
+  color: rgba(255,77,0,0.06);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  white-space: nowrap;
+  letter-spacing: -0.05em;
+}
+.final-cta-inner { position: relative; z-index: 1; max-width: 680px; margin: 0 auto; }
+.final-cta h2 { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1.25rem; }
+.final-cta p { font-size: 1rem; color: var(--cream-dim); margin-bottom: 2.5rem; line-height: 1.85; }
+
+/* FOOTER */
+footer {
+  background: var(--dark);
+  padding: 3rem 2rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+footer p { font-size: 12px; color: var(--cream-dim); line-height: 1.8; }
+footer a { color: var(--amber); text-decoration: none; }
+
+/* ANIMATIONS */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav { padding: 1rem 1.5rem; }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .for-who-grid { grid-template-columns: 1fr; }
+  .testi-grid { grid-template-columns: 1fr; }
+  .hero-proof { gap: 1.5rem; }
+  .module-row { grid-template-columns: 60px 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-brand">AI Savvy CEO</a>
+  <a href="#pricing" class="nav-cta">Get the Blueprint →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-label">The AI Channel Blueprint</div>
+  <h1>Build a Profitable<br>YouTube Channel.<br><em>Without a Camera.</em></h1>
+  <p class="hero-sub">
+    The exact system that generated <strong>$57,053 in month one</strong> from a faceless AI YouTube channel — $9,835 in ad revenue and $47,218 in affiliate commissions — now packaged into a step-by-step course for anyone who wants to build a YouTube channel without ever being on camera.
+  </p>
+  <div class="hero-proof">
+    <div class="proof-item">
+      <div class="proof-num">$57,053</div>
+      <div class="proof-label">Month one · ads + affiliates</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-num">$47,218</div>
+      <div class="proof-label">Month one affiliates</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-num">3–5 hrs</div>
+      <div class="proof-label">Per week to run it</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-num">3×</div>
+      <div class="proof-label">Replicated with others</div>
+    </div>
+  </div>
+  <div class="hero-ctas">
+    <a href="#pricing" class="btn-hero">Get Instant Access →</a>
+    <a href="#story" class="btn-ghost">Read the Story First</a>
+  </div>
+</section>
+
+<!-- INCOME BAR -->
+<div class="income-section">
+  <div class="income-label">First monetized month · Ads + Affiliates · Documented</div>
+  <div class="income-statement">In its <em>first monetized month</em> — on a four-month-old channel — this faceless AI channel generated <em>$9,835</em> in YouTube ad revenue and <em>$47,218</em> in affiliate commissions: <em>$57,053</em> combined.</div>
+  <p class="income-sub">$9,835 YouTube ad revenue · $47,218 affiliate commissions · $0 course sales · $0 sponsorships.</p>
+</div>
+
+<!-- WHO IT'S FOR -->
+<div class="section">
+  <div class="section-label">Is this for you?</div>
+  <h2>You want to do YouTube.<br><em>You just don't want to be on camera.</em></h2>
+  <p class="lead">There's really only one requirement: you want to start a YouTube channel, but you don't want to be on camera. Whatever your background, AI handles the face, the voice, and the production. Here are just some of the people already doing it.</p>
+  <div class="for-who-grid">
+    <div class="for-card">
+      <div class="for-icon">💼</div>
+      <div class="for-title">Finance & Real Estate Professionals</div>
+      <div class="for-desc">Mortgage brokers, financial advisors, real estate investors — people making decisions with real money who understand what others desperately need to know.</div>
+    </div>
+    <div class="for-card">
+      <div class="for-icon">🏥</div>
+      <div class="for-title">Healthcare & Legal Experts</div>
+      <div class="for-desc">Nurses, doctors, attorneys, pharmacists — decades of knowledge that an anxious public is actively searching for on YouTube right now.</div>
+    </div>
+    <div class="for-card">
+      <div class="for-icon">🔧</div>
+      <div class="for-title">Trades & Skilled Professionals</div>
+      <div class="for-desc">Electricians, plumbers, contractors, mechanics — some of the highest-CPM audiences on YouTube are homeowners and DIYers who trust the person on screen.</div>
+    </div>
+    <div class="for-card">
+      <div class="for-icon">📊</div>
+      <div class="for-title">Business Owners & Entrepreneurs</div>
+      <div class="for-desc">People who've built something, survived something, or learned something the hard way — and whose story other entrepreneurs need to hear.</div>
+    </div>
+    <div class="for-card">
+      <div class="for-icon">🎓</div>
+      <div class="for-title">Retired & Semi-Retired Professionals</div>
+      <div class="for-desc">The accountant who retired at 62. The banker who left the industry. People who've closed the chapter on their career but haven't closed the chapter on what they know.</div>
+    </div>
+    <div class="for-card">
+      <div class="for-icon">📷</div>
+      <div class="for-title">Camera-Shy Experts — All Backgrounds</div>
+      <div class="for-desc">The one non-negotiable. If the idea of sitting in front of a camera has stopped you — this course was built specifically to remove that barrier, permanently.</div>
+    </div>
+  </div>
+</div>
+
+<!-- STORY -->
+<div class="story-section" id="story">
+  <div class="story-inner">
+    <div class="section-label" style="text-align:center; margin-bottom:2rem;">The story behind the system</div>
+    <h2 style="text-align:center; margin-bottom:2.5rem;">Seven months.<br><em>One quiet experiment.</em></h2>
+    <p>Seven months ago I sat down in front of a camera — except I never actually sat in front of a camera. I used an AI avatar. A digital version of me. And I started a YouTube channel about Bitcoin and personal finance, targeting people like me — people in their 40s, 50s, and 60s watching the market, watching their retirement accounts, asking one question: <strong>What do I do with my money right now?</strong></p>
+    <p>I didn't know if anyone would watch. I didn't know if the AI avatar thing would work. I didn't know if I was too late, too old, or too ordinary to build an audience on YouTube.</p>
+    <p>What I did know was this — I had 25 years of experience in mortgage and finance. I understood how money moved. I understood how systems worked. And I was watching people around me make expensive mistakes — not because they were careless, but because <strong>nobody was explaining things clearly.</strong></p>
+    <div class="pull-quote">
+      <p>"Month one — almost nothing. Month two — it started moving. Month three — something clicked. And then October happened."</p>
+    </div>
+    <p>On October 14th, I got the email from YouTube. Monetization approved. My first monetized month? <em>$9,835</em> in YouTube ad revenue — and <em>$47,218</em> in affiliate commissions. <strong>$57,053 combined. In one month.</strong> From a four-month-old channel. Before a single course sale.</p>
+    <p>That is not a typo. That is a bank deposit I can point to. And that is a result I have since replicated — not once, not twice — but <strong>three times with people I've personally coached through this exact process.</strong></p>
+  </div>
+</div>
+
+<!-- MODULES -->
+<div class="section">
+  <div class="section-label">What's inside</div>
+  <h2>Seven modules.<br><em>The complete system.</em></h2>
+  <p class="lead">Every module is built around one principle: you should be able to implement it the same week you watch it. No fluff, no filler.</p>
+  <div class="modules-grid">
+    <div class="module-row">
+      <div class="module-num">1</div>
+      <div class="module-content">
+        <div class="module-title">Finding Your Million-Dollar Niche</div>
+        <div class="module-desc">The three-question formula for identifying a niche that aligns your expertise, the right audience, and YouTube's highest-paying ad categories. This is the decision that determines everything.</div>
+        <div class="module-items">
+          <span class="module-tag">Niche selection</span>
+          <span class="module-tag">CPM research</span>
+          <span class="module-tag">Audience alignment</span>
+        </div>
+      </div>
+    </div>
+    <div class="module-row">
+      <div class="module-num">2</div>
+      <div class="module-content">
+        <div class="module-title">Building Your AI Avatar</div>
+        <div class="module-desc">Complete HeyGen setup walkthrough — creating your digital presenter, training it to your voice, and producing your first professional video without a camera, studio, or crew.</div>
+        <div class="module-items">
+          <span class="module-tag">HeyGen</span>
+          <span class="module-tag">Avatar training</span>
+          <span class="module-tag">Voice matching</span>
+        </div>
+      </div>
+    </div>
+    <div class="module-row">
+      <div class="module-num">3</div>
+      <div class="module-content">
+        <div class="module-title">Scripting Videos That Convert</div>
+        <div class="module-desc">The exact script framework used on every video — from the 30-second hook that stops the scroll, to the body structure that builds trust, to the CTA that turns viewers into buyers.</div>
+        <div class="module-items">
+          <span class="module-tag">Hook writing</span>
+          <span class="module-tag">Script structure</span>
+          <span class="module-tag">AI scripting tools</span>
+        </div>
+      </div>
+    </div>
+    <div class="module-row">
+      <div class="module-num">4</div>
+      <div class="module-content">
+        <div class="module-title">Production & Editing Without Expertise</div>
+        <div class="module-desc">The complete AI tool stack for editing, captions, Shorts creation, and thumbnail generation — producing broadcast-quality content in under two hours per video.</div>
+        <div class="module-items">
+          <span class="module-tag">Submagic</span>
+          <span class="module-tag">CapCut</span>
+          <span class="module-tag">Thumbnail AI</span>
+        </div>
+      </div>
+    </div>
+    <div class="module-row">
+      <div class="module-num">5</div>
+      <div class="module-content">
+        <div class="module-title">YouTube SEO & Growth Strategy</div>
+        <div class="module-desc">How to get found on YouTube from day one using vidIQ, keyword research, title frameworks, and the posting frequency strategy that trains the algorithm fast.</div>
+        <div class="module-items">
+          <span class="module-tag">vidIQ</span>
+          <span class="module-tag">Keyword research</span>
+          <span class="module-tag">Algorithm strategy</span>
+        </div>
+      </div>
+    </div>
+    <div class="module-row">
+      <div class="module-num">6</div>
+      <div class="module-content">
+        <div class="module-title">The Affiliate System That Pays From Day One</div>
+        <div class="module-desc">How to set up affiliate income that works before monetization — the right platforms, how to match products to your specific audience, and why most creators leave 80% of this money on the table.</div>
+        <div class="module-items">
+          <span class="module-tag">Ads by Money</span>
+          <span class="module-tag">Affiliate strategy</span>
+          <span class="module-tag">Link placement</span>
+        </div>
+      </div>
+    </div>
+    <div class="module-row">
+      <div class="module-num">7</div>
+      <div class="module-content">
+        <div class="module-title">Stacking Revenue Streams</div>
+        <div class="module-desc">Beyond AdSense — how to layer affiliate income, digital products, coaching offers, and sponsorships so that every video works harder than the last. The compounding machine.</div>
+        <div class="module-items">
+          <span class="module-tag">Revenue stacking</span>
+          <span class="module-tag">Course creation</span>
+          <span class="module-tag">Sponsorships</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div style="background: var(--dark-2); padding: 6rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div style="max-width:1000px; margin:0 auto; padding: 0 2rem;">
+    <div class="section-label">Early results</div>
+    <h2>The system works.<br><em>Here's the proof.</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-text">"I launched my channel six weeks after going through this system. Hit monetization in month four. Brenda and I joke that we owe Tim more than what the course cost — by a lot."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div>
+            <div class="testi-name">Steve</div>
+            <div class="testi-detail">Personal Finance Channel · Monetized Month 4</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-text">"I run my channel from Mexico using an avatar that looks nothing like me. I made my first affiliate commission before I hit 500 subscribers. I didn't think any of this was possible for someone like me."</div>
+        <div class="testi-author">
+          <div class="testi-avatar">B</div>
+          <div>
+            <div class="testi-name">Brenda</div>
+            <div class="testi-detail">Lifestyle & Finance Channel · Based in Mexico</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRICING -->
+<style>
+.pricing-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 3rem;
+}
+@media (max-width: 900px) {
+  .pricing-grid-3 { grid-template-columns: 1fr; }
+}
+</style>
+<div class="pricing-section" id="pricing">
+  <div class="pricing-inner">
+    <div class="section-label" style="text-align:center;">Choose your path</div>
+    <h2 style="text-align:center;">Three ways in.<br><em>One destination.</em></h2>
+    <p class="lead" style="text-align:center; margin-left:auto; margin-right:auto;">Whether you want to move at your own pace, get a jump-start session, or have someone in your corner every step of the way — there's a tier built for exactly how you work.</p>
+
+    <div class="pricing-grid-3">
+
+      <!-- TIER 1 — SELF PACED -->
+      <div class="price-card">
+        <div class="price-tier">Tier One</div>
+        <div class="price-name">Self-Paced Course</div>
+        <div class="price-desc">The complete AI Channel Blueprint — seven modules, full video library, tool tutorials, and templates. Work through it on your schedule, implement at your pace.</div>
+        <div class="price-amount">$497</div>
+        <div class="price-note">One-time payment · Lifetime access · Instant start</div>
+        <div class="price-includes">
+          <div class="price-item"><span class="price-check">✓</span> All 7 course modules (video + written)</div>
+          <div class="price-item"><span class="price-check">✓</span> Full AI tool stack tutorials (HeyGen, vidIQ, Submagic, CapCut)</div>
+          <div class="price-item"><span class="price-check">✓</span> Script templates and niche research framework</div>
+          <div class="price-item"><span class="price-check">✓</span> Affiliate setup walkthrough (Ads by Money)</div>
+          <div class="price-item"><span class="price-check">✓</span> Lifetime access + all future updates</div>
+          <div class="price-item"><span class="price-check">✓</span> Private community access</div>
+          <div class="price-item"><span class="price-check">✓</span> Your website HTML emailed within 24 hrs of completing the course</div>
+        </div>
+        <a href="https://www.paypal.com/ncp/payment/GKU8SVZ2L6ELJ" class="btn-enroll-ghost">Enroll — $497 →</a>
+      </div>
+
+      <!-- TIER 2 — DONE WITH YOU -->
+      <div class="price-card featured">
+        <div class="featured-badge">Most Popular</div>
+        <div class="price-tier">Tier Two</div>
+        <div class="price-name">Done With You</div>
+        <div class="price-desc">Everything in the self-paced course, plus three private Google Meet sessions, personal video reviews, 60 days of WhatsApp access, and a tailored 90-day monetization plan.</div>
+        <div class="price-amount">$2,497</div>
+        <div class="price-note">One-time payment · Limited spots · Starts this week</div>
+        <div class="price-includes">
+          <div class="price-item"><span class="price-check">✓</span> Everything in Tier One</div>
+          <div class="price-item"><span class="price-check">✓</span> 3 private Google Meet sessions (niche, launch &amp; 30-day review)</div>
+          <div class="price-item"><span class="price-check">✓</span> Personal review of your first 3 videos before publishing</div>
+          <div class="price-item"><span class="price-check">✓</span> 60 days direct WhatsApp access</div>
+          <div class="price-item"><span class="price-check">✓</span> Avatar setup completed together in session one</div>
+          <div class="price-item"><span class="price-check">✓</span> Priority affiliate setup review</div>
+          <div class="price-item"><span class="price-check">✓</span> Detailed 90-day monetization plan tailored to your niche</div>
+          <div class="price-item"><span class="price-check">✓</span> Website emailed within 24 hrs of completing the course</div>
+        </div>
+        <a href="https://www.paypal.com/ncp/payment/428G2FWY2VKLW" class="btn-enroll">Apply — $2,497 →</a>
+      </div>
+
+      <!-- TIER 3 — DONE FOR YOU -->
+      <div class="price-card" style="border-color: var(--border-amber);">
+        <div class="price-tier" style="color: var(--amber-light);">Tier Three</div>
+        <div class="price-name">Done For You</div>
+        <div class="price-desc">We build the whole thing. Avatar, voice, website, YouTube channel, and a full 365-day content strategy — all done. You show up and grow.</div>
+        <div class="price-amount" style="font-size:3.25rem;">$4,997</div>
+        <div class="price-note">One-time payment · 3 spots maximum · Apply first</div>
+        <div class="price-includes">
+          <div class="price-item"><span class="price-check">✓</span> Everything in Tiers One and Two</div>
+          <div class="price-item"><span class="price-check">✓</span> Complete 365-day content strategy planned for your channel</div>
+          <div class="price-item"><span class="price-check">✓</span> AI avatar &amp; professional voice clone created from your 2-min video</div>
+          <div class="price-item"><span class="price-check">✓</span> Full vidIQ setup &amp; Claude Cowork onboarding — done for you</div>
+          <div class="price-item"><span class="price-check">✓</span> Website fully set up &amp; launched (live, not just emailed)</div>
+          <div class="price-item"><span class="price-check">✓</span> YouTube channel set up &amp; launched with your branding</div>
+          <div class="price-item"><span class="price-check">✓</span> All tools, trade secrets &amp; systems shared privately</div>
+        </div>
+        <a href="https://www.paypal.com/ncp/payment/SCJQQX4FMW4BQ" class="btn-enroll" style="background:transparent; color:var(--amber); border:1.5px solid var(--amber);">Apply — $4,997 →</a>
+      </div>
+
+    </div>
+
+    <!-- VALUE REMINDER -->
+    <div style="text-align:center; margin: 2.5rem auto 0; max-width:620px; padding:1.5rem; border:1px solid var(--border); border-radius:8px; background:var(--amber-dim);">
+      <p style="font-family:'Space Mono',monospace; font-size:11px; color:var(--amber); letter-spacing:0.15em; text-transform:uppercase; margin-bottom:0.5rem;">Put it in perspective</p>
+      <p style="font-size:14px; color:var(--cream-dim); line-height:1.8;">The system behind this course generated <strong style="color:var(--white);">$57,053 in its first monetized month.</strong> Even if you achieve 10% of that result — $5,700 — every tier on this page pays for itself before month two.</p>
+    </div>
+
+    <!-- GUARANTEE -->
+    <div class="guarantee" style="margin-top:2rem;">
+      <div class="guarantee-title">30-Day Implementation Guarantee</div>
+      <p>Go through the first three modules, implement the steps, and if you don't feel confident launching your channel — reach out within 30 days for a full refund. No hoops. No questions.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="section">
+  <div class="section-label">Common questions</div>
+  <h2>Before you decide.<br><em>Read this.</em></h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do I need any technical experience? <span class="arrow">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">No. Every tool in this system was chosen specifically because it requires no coding, no design experience, and no video production background. If you can use a smartphone and write an email, you have everything you need to start.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How much does the AI tool stack cost monthly? <span class="arrow">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">The full stack — HeyGen, vidIQ, Submagic, and CapCut — runs approximately $80–$150/month depending on the plans you choose. Most students recoup that within their first month of affiliate commissions. The course walks through the most cost-effective entry points for each tool.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How long until I can expect to make money? <span class="arrow">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Affiliate income can start before you hit 1,000 subscribers — often within the first 60–90 days if you follow the system. YouTube ad revenue (monetization) typically takes 4–7 months of consistent posting. The students who move fastest are posting 3–6 times per week in the first 90 days.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What if I don't have a niche yet? <span class="arrow">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Module 1 is entirely dedicated to niche selection. Most students come in without a clear niche and leave that first module with a specific, researched direction. The framework works for any field — finance, health, real estate, trades, legal, business, and more.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What's included in the coaching tier's Zoom sessions? <span class="arrow">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Session one covers niche validation and avatar setup together. Session two is a full launch review — channel branding, first video critique, affiliate link structure. Session three (at day 45) is a performance review: what's working, what to adjust, and how to push into monetization. WhatsApp access covers everything in between.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is this only for finance content? <span class="arrow">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Not at all. The system works for any niche where people have expertise worth sharing. The finance example is used throughout because that's the proof case — but students are applying this to health, real estate, legal, trades, business coaching, and more.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FINAL CTA -->
+<div class="final-cta">
+  <div class="final-cta-inner">
+    <div class="section-label">The window is open</div>
+    <h2>Your expertise is<br><em>worth more than this.</em></h2>
+    <p>Twenty years of knowledge sitting in your head. An audience of people who need exactly what you know — searching YouTube for it right now. The only thing missing is the system to connect them. That's what this course is.</p>
+    <div class="hero-ctas" style="justify-content:center;">
+      <a href="#pricing" class="btn-hero">Get the Blueprint →</a>
+    </div>
+    <p style="margin-top:1.5rem; font-size:12px; color:var(--cream-dim);">$497 self-paced · $2,497 done-with-you · $4,997 done-for-you · 30-day guarantee</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 AI Savvy CEO. All rights reserved.<br>
+  <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a><br><br>
+  <span style="font-size:11px; opacity:0.6;">Results shown are real and documented. Individual results will vary based on niche, consistency, and implementation. This is not a get-rich-quick program. Income claims reflect actual documented results and are not guaranteed for all students.</span></p>
+</footer>
+
+<script>
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+</script>
+</body>
+</html>

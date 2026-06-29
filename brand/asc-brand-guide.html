@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Savvy CEO — Brand Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  :root {
+    --bg: #F5F3EE;
+    --bg-2: #ECEAE3;
+    --dark: #0E0E0E;
+    --accent: #FF4D00;
+    --accent-2: #FFB800;
+    --accent-3: #00C9A7;
+    --text: #0E0E0E;
+    --muted: #6B6860;
+    --border: rgba(14,14,14,0.12);
+    --white: #FFFFFF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+  }
+
+  /* HEADER */
+  .header {
+    background: var(--dark);
+    border-radius: 16px;
+    padding: 2.5rem 3rem;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: 'ASC';
+    position: absolute;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 18rem;
+    color: rgba(255,255,255,0.03);
+    right: -2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    letter-spacing: -0.05em;
+    line-height: 1;
+    pointer-events: none;
+  }
+  .header-eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: rgba(255,255,255,0.35);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .header-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 3rem;
+    color: #fff;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .header-logo span { color: var(--accent); }
+  .logo-dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: inline-block;
+    animation: blink 2s infinite;
+    flex-shrink: 0;
+  }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .header-sub {
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+    font-weight: 300;
+    margin-top: 0.5rem;
+  }
+
+  /* SECTION STRUCTURE */
+  .section { margin-bottom: 3rem; }
+  .section-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: var(--dark);
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+  }
+  hr.divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 3rem 0;
+  }
+
+  /* CARDS */
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .card-dark {
+    background: var(--dark);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .card-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+
+  /* PROMISE */
+  .promise-box {
+    border-left: 3px solid var(--accent);
+    padding: 1rem 1.25rem;
+    background: rgba(255,77,0,0.05);
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 1rem;
+  }
+  .promise-text {
+    font-size: 15px;
+    font-style: italic;
+    color: var(--dark);
+    line-height: 1.7;
+    font-weight: 400;
+  }
+
+  /* VOICE GRID */
+  .voice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .voice-card { border-radius: 10px; padding: 1.25rem; }
+  .voice-card.yes { background: rgba(0,201,167,0.07); border: 1px solid rgba(0,201,167,0.25); }
+  .voice-card.no { background: rgba(255,77,0,0.06); border: 1px solid rgba(255,77,0,0.2); }
+  .voice-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+  .voice-tag.yes { color: #00C9A7; }
+  .voice-tag.no { color: #FF4D00; }
+  .voice-item {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 5px;
+    padding-left: 1.1rem;
+    position: relative;
+    line-height: 1.5;
+  }
+  .voice-item::before { position: absolute; left: 0; font-weight: 700; }
+  .voice-card.yes .voice-item::before { content: '✓'; color: #00C9A7; }
+  .voice-card.no .voice-item::before { content: '✗'; color: #FF4D00; }
+
+  /* AUDIENCE PILLS */
+  .pill {
+    display: inline-block;
+    background: rgba(255,77,0,0.08);
+    border: 1px solid rgba(255,77,0,0.2);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin: 3px;
+  }
+
+  /* COLOR PALETTE */
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .swatch { border-radius: 10px; overflow: hidden; border: 1px solid var(--border); }
+  .swatch-color { height: 72px; width: 100%; }
+  .swatch-info { padding: 10px 12px; background: var(--white); }
+  .swatch-name { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 13px; color: var(--dark); }
+  .swatch-hex { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .swatch-role { font-size: 11px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+
+  /* USAGE BARS */
+  .usage-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .usage-label { font-size: 12px; color: var(--muted); width: 110px; flex-shrink: 0; }
+  .usage-bar-bg { flex: 1; height: 6px; border-radius: 3px; background: var(--bg-2); overflow: hidden; }
+  .usage-bar-fill { height: 100%; border-radius: 3px; }
+
+  /* TYPOGRAPHY SPECIMENS */
+  .type-specimen { border-bottom: 1px solid var(--border); padding: 1.25rem 0; }
+  .type-specimen:last-child { border-bottom: none; padding-bottom: 0; }
+  .type-meta { font-family: 'Space Mono', monospace; font-size: 10px; color: var(--muted); margin-bottom: 0.6rem; letter-spacing: 0.05em; }
+  .type-note { font-size: 11px; color: var(--muted); margin-top: 6px; line-height: 1.6; }
+
+  /* LOGO DEMOS */
+  .logo-demo-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 1rem; }
+  .logo-demo-box {
+    border-radius: 10px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .logo-demo-box.dark { background: var(--dark); }
+  .logo-demo-box.light { background: var(--white); border: 1px solid var(--border); }
+  .logo-lockup {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-lockup.on-dark { color: #fff; }
+  .logo-lockup.on-light { color: var(--dark); }
+
+  /* BUTTONS */
+  .btn-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 0.75rem 0; }
+  .dbtn {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border-radius: 4px;
+    padding: 11px 22px;
+    border: none;
+    cursor: default;
+  }
+  .dbtn-dark { background: var(--dark); color: #fff; }
+  .dbtn-accent { background: var(--accent); color: #fff; }
+  .dbtn-outline { background: transparent; border: 1.5px solid var(--border); color: var(--muted); }
+
+  /* REAL FRAMEWORK */
+  .real-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .real-card {
+    background: var(--dark);
+    border-radius: 10px;
+    padding: 1.25rem 1rem;
+    text-align: center;
+  }
+  .real-letter {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .real-word {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    margin-bottom: 0.5rem;
+  }
+  .real-desc { font-size: 11px; color: rgba(255,255,255,0.45); line-height: 1.5; }
+
+  /* STATS */
+  .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .stat-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    color: var(--dark);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-label { font-size: 12px; color: var(--muted); line-height: 1.4; }
+
+  /* TOOLS */
+  .tools-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tool-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+  }
+  .tool-card.primary { border-left-color: var(--accent); }
+  .tool-name { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 14px; color: var(--dark); margin-bottom: 4px; }
+  .tool-desc { font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+  /* TICKER */
+  .ticker-wrap {
+    background: var(--accent);
+    border-radius: 6px;
+    padding: 10px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0.75rem 0;
+  }
+  .ticker-inner {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0 1.5rem;
+  }
+
+  /* COPY EXAMPLES */
+  .copy-example {
+    background: var(--bg-2);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 8px;
+  }
+  .copy-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .copy-text { font-size: 13px; color: var(--dark); line-height: 1.6; }
+  .copy-text em { font-style: italic; color: var(--accent); }
+
+  /* TWO COL */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  /* TABLE */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+  }
+  td {
+    padding: 0.6rem 0.75rem;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+    line-height: 1.5;
+  }
+  tr:last-child td { border-bottom: none; }
+  td:first-child { font-weight: 500; }
+  td code {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    background: var(--bg-2);
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  /* FOOTER */
+  .guide-footer {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+  }
+  .guide-footer-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: var(--dark);
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .guide-footer-logo span { color: var(--accent); }
+  .guide-footer p { font-size: 12px; color: var(--muted); }
+
+  @media print {
+    body { padding: 1rem; }
+    .header { break-inside: avoid; }
+    .section { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-eyebrow">Brand Identity System · 2026</div>
+  <div class="header-logo">
+    <span class="logo-dot"></span>AI Savvy <span>CEO</span>
+  </div>
+  <div class="header-sub">aisavvyceo.io · Complete brand guide for marketing, content, and creative use</div>
+</div>
+
+
+<!-- 01 BRAND FOUNDATION -->
+<div class="section">
+  <div class="section-label">01 — Brand Foundation</div>
+  <div class="section-title">Who we are</div>
+
+  <div class="promise-box">
+    <div class="card-label" style="color:var(--accent); margin-bottom:4px;">Channel Promise</div>
+    <div class="promise-text">"When AI has you overwhelmed or scared, ASC shows what's actually possible — from someone who's already done it."</div>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Mission</div>
+    <p style="font-size:14px; color:var(--muted); line-height:1.8;">Demystify AI for entrepreneurs. No hype, no theory — documented real-world systems that generate income. Built by a solo creator using AI avatar technology, proving anyone can build a profitable channel without showing their face or quitting their day job.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:1rem;">Tone &amp; Persona</div>
+    <div class="voice-grid">
+      <div class="voice-card yes">
+        <div class="voice-tag yes">We Are</div>
+        <div class="voice-item">Mentor / coach — never guru</div>
+        <div class="voice-item">Direct and results-first</div>
+        <div class="voice-item">Honest about what works</div>
+        <div class="voice-item">Calm confidence, not hype</div>
+        <div class="voice-item">Practical over theoretical</div>
+        <div class="voice-item">Truth-followers, not trend-chasers</div>
+      </div>
+      <div class="voice-card no">
+        <div class="voice-tag no">We Avoid</div>
+        <div class="voice-item">Overpromising income results</div>
+        <div class="voice-item">Clickbait / FOMO tactics</div>
+        <div class="voice-item">AI jargon and buzzwords</div>
+        <div class="voice-item">Dismissing the skeptic</div>
+        <div class="voice-item">Theory without documented proof</div>
+        <div class="voice-item">Guru personality positioning</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Target Audience</div>
+    <div>
+      <span class="pill">Overwhelmed by AI hype</span>
+      <span class="pill">Scared of being left behind</span>
+      <span class="pill">Entrepreneurs</span>
+      <span class="pill">Solopreneurs</span>
+      <span class="pill">Side hustlers</span>
+      <span class="pill">Online business owners</span>
+      <span class="pill">Aspiring faceless creators</span>
+      <span class="pill">Non-technical beginners</span>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 02 COLOR SYSTEM -->
+<div class="section">
+  <div class="section-label">02 — Color System</div>
+  <div class="section-title">Palette</div>
+
+  <div class="palette-grid" style="margin-bottom:1.5rem;">
+    <div class="swatch">
+      <div class="swatch-color" style="background:#FF4D00;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Burn Orange</div>
+        <div class="swatch-hex">#FF4D00</div>
+        <div class="swatch-role">Primary accent — CTAs, logo dot, highlights, links, section labels on light bg</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#FFB800;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Signal Yellow</div>
+        <div class="swatch-hex">#FFB800</div>
+        <div class="swatch-role">Secondary accent — section labels on dark bg, earnings callouts, course card accents</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#00C9A7;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Mint</div>
+        <div class="swatch-hex">#00C9A7</div>
+        <div class="swatch-role">Tertiary — "coming soon" states, future products, pipeline indicators only</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#0E0E0E;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Near Black</div>
+        <div class="swatch-hex">#0E0E0E</div>
+        <div class="swatch-role">Headlines, dark section backgrounds, primary button fill</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#F5F3EE; border-bottom:1px solid #e0ddd6;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Warm Cream</div>
+        <div class="swatch-hex">#F5F3EE</div>
+        <div class="swatch-role">Primary page background — always warm cream, never pure white</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#6B6860;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Warm Gray</div>
+        <div class="swatch-hex">#6B6860</div>
+        <div class="swatch-role">Body text, secondary labels, muted descriptions</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:1rem;">Usage Hierarchy — more bar = more surface area in designs</div>
+    <div class="usage-row"><div class="usage-label">Near Black</div><div class="usage-bar-bg"><div class="usage-bar-fill" style="width:75%;background:#0E0E0E;"></div></div></div>
+    <div class="usage-row"><div class="usage-label">Warm Cream</div><div class="usage-bar-bg"><div class="usage-bar-fill" style="width:65%;background:#D8D6D0;"></div></div></div>
+    <div class="usage-row"><div class="usage-label">Burn Orange</div><div class="usage-bar-bg"><div class="usage-bar-fill" style="width:30%;background:#FF4D00;"></div></div></div>
+    <div class="usage-row"><div class="usage-label">Signal Yellow</div><div class="usage-bar-bg"><div class="usage-bar-fill" style="width:12%;background:#FFB800;"></div></div></div>
+    <div class="usage-row" style="margin-bottom:0;"><div class="usage-label">Mint</div><div class="usage-bar-bg"><div class="usage-bar-fill" style="width:6%;background:#00C9A7;"></div></div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Color Rules</div>
+    <table>
+      <tr><th>Rule</th><th>Detail</th></tr>
+      <tr><td>Never orange on orange</td><td>Don't place orange text or elements on an orange background</td></tr>
+      <tr><td>Warm cream over pure white</td><td>Page backgrounds are always #F5F3EE, not #FFFFFF</td></tr>
+      <tr><td>Mint = future only</td><td>Reserve #00C9A7 exclusively for "coming soon" / pipeline states</td></tr>
+      <tr><td>Dark sections</td><td>Use #0E0E0E bg, white text, Signal Yellow (#FFB800) for labels</td></tr>
+      <tr><td>Hover states</td><td>Orange hover: #E03D00 (darker). Dark hover: #222</td></tr>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 03 TYPOGRAPHY -->
+<div class="section">
+  <div class="section-label">03 — Typography</div>
+  <div class="section-title">Type System</div>
+
+  <div class="card">
+    <div class="type-specimen">
+      <div class="type-meta">SYNE 800 — Display / Headlines / Logo</div>
+      <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:3rem;letter-spacing:-.03em;line-height:0.95;color:var(--dark);">AI Without<br>The BS.</div>
+      <div class="type-note">Use for: H1, H2, logo wordmark, hero stats, section titles. Always tight tracking (−0.03em). Line-height 0.93–1.05 for display sizes.</div>
+    </div>
+
+    <div class="type-specimen">
+      <div class="type-meta">DM SANS 300 — Body / Lead Copy / Descriptions</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:300;font-size:16px;line-height:1.8;color:var(--muted);max-width:560px;">The YouTube channel and course platform for entrepreneurs who want to build real income streams using AI — without showing their face or quitting their day job.</div>
+      <div class="type-note">Use for: all body copy, lead paragraphs, card descriptions. Light weight (300) is the default. DM Sans 500 for inline emphasis ("strong" words).</div>
+    </div>
+
+    <div class="type-specimen">
+      <div class="type-meta">SPACE MONO 700 — Labels / UI / CTAs / Badges</div>
+      <div style="font-family:'Space Mono',monospace;font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);">Real Results · AI Tools · Start Earning</div>
+      <div class="type-note">Use for: eyebrows, section labels, button text, badges, metadata, stat labels, ticker bar. Always uppercase with wide tracking (0.15–0.25em).</div>
+    </div>
+
+    <div class="type-specimen" style="border-bottom:none;">
+      <div class="type-meta">DM SANS 300 ITALIC — Headline Emphasis</div>
+      <div style="font-family:'DM Sans',sans-serif;font-style:italic;font-weight:300;font-size:2.5rem;color:var(--accent);letter-spacing:-.01em;line-height:1;">Start earning.</div>
+      <div class="type-note">Use for: second line of H2 emphasis. Orange + italic + DM Sans is the brand's signature "kicker" moment. Never overuse — one per section maximum.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Font Pairing Rules</div>
+    <table>
+      <tr><th>Element</th><th>Font</th><th>Weight</th><th>Style</th></tr>
+      <tr><td>H1 Hero</td><td>Syne</td><td>800</td><td>Uppercase or title case</td></tr>
+      <tr><td>H2 Section</td><td>Syne</td><td>800</td><td>Mixed with DM Sans italic kicker</td></tr>
+      <tr><td>Body / Lead</td><td>DM Sans</td><td>300</td><td>Sentence case, 1.7–1.8 line-height</td></tr>
+      <tr><td>Buttons</td><td>Space Mono</td><td>700</td><td>Uppercase, tracked</td></tr>
+      <tr><td>Labels / Tags</td><td>Space Mono</td><td>700</td><td>Uppercase, 10–11px</td></tr>
+      <tr><td>Stats / Numbers</td><td>Syne</td><td>800</td><td>Tight tracking −0.03em</td></tr>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 04 LOGO -->
+<div class="section">
+  <div class="section-label">04 — Logo &amp; Wordmark</div>
+  <div class="section-title">Identity</div>
+
+  <div class="logo-demo-row">
+    <div class="logo-demo-box dark">
+      <div class="logo-lockup on-dark">
+        <span class="logo-dot"></span>AI Savvy CEO
+      </div>
+    </div>
+    <div class="logo-demo-box light">
+      <div class="logo-lockup on-light">
+        <span class="logo-dot"></span>AI Savvy CEO
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Logo Rules</div>
+    <table>
+      <tr><th>Rule</th><th>Detail</th></tr>
+      <tr><td>The blinking dot</td><td>Core brand element — never remove or replace with a static shape</td></tr>
+      <tr><td>Dark background</td><td>White wordmark + orange animated dot</td></tr>
+      <tr><td>Light background</td><td>Near-black (#0E0E0E) wordmark + orange animated dot</td></tr>
+      <tr><td>Minimum clear space</td><td>Equal to the height of the logo dot on all sides</td></tr>
+      <tr><td>Never</td><td>Orange wordmark on orange background. Dot removed. Static dot.</td></tr>
+      <tr><td>Wordmark font</td><td>Syne 800, letter-spacing −0.01em, natural case</td></tr>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 05 BUTTONS & UI -->
+<div class="section">
+  <div class="section-label">05 — Buttons &amp; UI Elements</div>
+  <div class="section-title">Components</div>
+
+  <div class="card">
+    <div class="card-label">Button Hierarchy</div>
+    <div class="btn-row" style="margin-top:1rem;">
+      <div class="dbtn dbtn-dark">GET THE COURSE →</div>
+      <div class="dbtn dbtn-accent">START FREE →</div>
+      <div class="dbtn dbtn-outline">Watch Channel</div>
+    </div>
+    <div style="margin-top:1rem;">
+      <table>
+        <tr><th>Style</th><th>When to use</th></tr>
+        <tr><td>Dark (#0E0E0E)</td><td>Primary conversion action — course CTA, subscribe, primary page CTA</td></tr>
+        <tr><td>Orange (#FF4D00)</td><td>Nav CTA, top-of-funnel entry point, affiliate "Try free" buttons</td></tr>
+        <tr><td>Outline</td><td>Secondary action — "Watch Channel", "Learn More", non-conversion</td></tr>
+      </table>
+    </div>
+    <div style="margin-top:1rem;font-size:12px;color:var(--muted);">All button text in Space Mono 700, uppercase, 12–13px, tracked +0.03em. Border-radius: 4px. Hover: translateY(−2px) + box-shadow.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Ticker / Announcement Bar</div>
+    <div class="ticker-wrap">
+      <div class="ticker-inner">AI AVATAR VIDEOS · ZERO CAMERA TIME · REAL INCOME · NO HYPE · PROVEN SYSTEMS · AFFILIATE + ADSENSE · FACELESS CHANNEL →</div>
+    </div>
+    <div style="font-size:12px;color:var(--muted);">Solid orange background (#FF4D00). Space Mono 700, white, uppercase, tracked. Use for: product launches, promotions, channel announcements, key message amplification.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Section Label Pattern</div>
+    <div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:0.25em;color:var(--accent);text-transform:uppercase;">01 — Brand Foundation</div>
+    <div style="font-size:12px;color:var(--muted);margin-top:0.5rem;">Used to introduce every major section. Format: <code style="font-family:'Space Mono',monospace;font-size:11px;background:var(--bg-2);padding:1px 5px;border-radius:3px;">NN — Section Name</code> in Space Mono, Burn Orange, 10px, 0.25em tracking, uppercase.</div>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 06 CONTENT FRAMEWORK -->
+<div class="section">
+  <div class="section-label">06 — Content Framework</div>
+  <div class="section-title">The R-E-A-L Playbook</div>
+
+  <div class="real-grid" style="margin-bottom:1.5rem;">
+    <div class="real-card">
+      <div class="real-letter" style="color:var(--accent);">R</div>
+      <div class="real-word">Reality Check</div>
+      <div class="real-desc">Cut through AI hype with truth</div>
+    </div>
+    <div class="real-card">
+      <div class="real-letter" style="color:var(--accent-2);">E</div>
+      <div class="real-word">Evidence</div>
+      <div class="real-desc">Show real numbers and real results</div>
+    </div>
+    <div class="real-card">
+      <div class="real-letter" style="color:var(--accent);">A</div>
+      <div class="real-word">Action</div>
+      <div class="real-desc">The AI skill you can use today</div>
+    </div>
+    <div class="real-card">
+      <div class="real-letter" style="color:var(--accent-3);">L</div>
+      <div class="real-word">Legacy</div>
+      <div class="real-desc">The long-term income impact</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Apply R-E-A-L to every content format</div>
+    <table>
+      <tr><th>Format</th><th>R-E-A-L in practice</th></tr>
+      <tr><td>YouTube Script</td><td>Hook challenges AI fear (R) → show $57K revenue (E) → walk through the tool stack (A) → paint the 12-month picture (L)</td></tr>
+      <tr><td>Email Newsletter</td><td>Open with a myth bust (R) → share a real win or stat (E) → give one actionable tip (A) → connect to bigger income vision (L)</td></tr>
+      <tr><td>Social Caption</td><td>Surprising truth (R) → proof point or number (E) → one thing to do now (A) → link to video/course (L)</td></tr>
+      <tr><td>Ad Copy</td><td>Challenge the fear (R) → lead with revenue number (E) → "Here's the system" (A) → CTA to course (L)</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:1rem;">Copy Examples by Format</div>
+
+    <div class="copy-example">
+      <div class="copy-tag">YouTube Title</div>
+      <div class="copy-text">I Built a <em>$9,500/Month</em> YouTube Channel With AI — Here's the Exact System</div>
+    </div>
+    <div class="copy-example">
+      <div class="copy-tag">Thumbnail Text</div>
+      <div class="copy-text"><em>$57K</em> FIRST MONTH · No Camera · No Experience</div>
+    </div>
+    <div class="copy-example">
+      <div class="copy-tag">Social Hook</div>
+      <div class="copy-text">The AI tool that made my channel <em>$57,053</em> in its first monetized month. Here's how I used it →</div>
+    </div>
+    <div class="copy-example">
+      <div class="copy-tag">Ad Headline</div>
+      <div class="copy-text">Build a Profitable YouTube Channel With AI. <em>No Camera. No Experience. Real Results.</em></div>
+    </div>
+    <div class="copy-example" style="margin-bottom:0;">
+      <div class="copy-tag">Email Subject</div>
+      <div class="copy-text">The faceless AI channel that made <em>$57K</em> in month one (here's the system)</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 07 PROOF POINTS -->
+<div class="section">
+  <div class="section-label">07 — Proof Points &amp; Credibility</div>
+  <div class="section-title">The numbers that sell</div>
+
+  <div class="stats-grid" style="margin-bottom:1.5rem;">
+    <div class="stat-card">
+      <div class="stat-num">$57K</div>
+      <div class="stat-label">Revenue in first monetized month</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">0×</div>
+      <div class="stat-label">Times on camera. Fully faceless.</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">$297+</div>
+      <div class="stat-label">Course entry price (self-paced)</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">How to use proof points in copy</div>
+    <table>
+      <tr><th>Do</th><th>Don't</th></tr>
+      <tr><td>Lead with the result, follow with the method</td><td>Lead with the method, bury the result</td></tr>
+      <tr><td>"Here's what happened in month one"</td><td>"Here's what will happen to you"</td></tr>
+      <tr><td>Use $57K in titles, thumbnails, ad headlines</td><td>Hedge the number or round it down</td></tr>
+      <tr><td>Pair with: "Results vary. Educational purposes only."</td><td>Imply guaranteed income for the viewer</td></tr>
+      <tr><td>Frame as documented system: "the exact playbook"</td><td>Frame as secret or shortcut</td></tr>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 08 AFFILIATE PARTNERS -->
+<div class="section">
+  <div class="section-label">08 — Affiliate Partners</div>
+  <div class="section-title">The tool ecosystem</div>
+
+  <div class="tools-grid" style="margin-bottom:1.25rem;">
+    <div class="tool-card primary">
+      <div class="tool-name">🎭 HeyGen</div>
+      <div class="tool-desc" style="margin-top:4px;">Primary partner. AI avatar video creation. The flagship affiliate — always feature first in tools content. Active affiliate link in place.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-name">📊 vidIQ</div>
+      <div class="tool-desc" style="margin-top:4px;">YouTube research, keyword tracking, competitor analysis. Pair with YouTube strategy content and channel growth tutorials.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-name">✏️ Submagic</div>
+      <div class="tool-desc" style="margin-top:4px;">AI captions, auto-cuts, Shorts creation. Feature in content repurposing and short-form video tutorials.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-name">🎬 CapCut</div>
+      <div class="tool-desc" style="margin-top:4px;">Free AI video editor. Entry-level recommendation with broad appeal — good for beginner-audience content.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Affiliate Disclosure Rules</div>
+    <table>
+      <tr><th>Placement</th><th>Required disclosure</th></tr>
+      <tr><td>Website tool links</td><td><code>rel="sponsored noopener"</code> on anchor tag</td></tr>
+      <tr><td>Page footer</td><td>"Some links are affiliate links."</td></tr>
+      <tr><td>YouTube descriptions</td><td>"Some links below are affiliate links. I may earn a commission at no extra cost to you."</td></tr>
+      <tr><td>Social posts with affiliate links</td><td>#ad or #sponsored per FTC guidelines</td></tr>
+      <tr><td>Tools section headline</td><td>If claiming "no paid placements," remove affiliate links or rephrase to "affiliate partners"</td></tr>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 09 PHOTOGRAPHY & VISUAL STYLE -->
+<div class="section">
+  <div class="section-label">09 — Visual Style</div>
+  <div class="section-title">Image &amp; design direction</div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Design Principles</div>
+    <table>
+      <tr><th>Principle</th><th>In practice</th></tr>
+      <tr><td>Editorial boldness</td><td>Large type, high contrast, generous white (cream) space</td></tr>
+      <tr><td>Credibility through specificity</td><td>Real revenue numbers over vague success imagery</td></tr>
+      <tr><td>Warm, not cold</td><td>Cream backgrounds over stark white — warmer and more trustworthy</td></tr>
+      <tr><td>Texture depth</td><td>Subtle noise overlay on backgrounds adds tactile premium feel</td></tr>
+      <tr><td>Dark sections = emphasis</td><td>Switch to near-black only for course offers, proof moments, and course CTA sections</td></tr>
+      <tr><td>Shadow accent</td><td>24px offset box-shadow in Burn Orange on hero card — use sparingly as a signature element</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-label" style="margin-bottom:0.75rem;">Thumbnail Style Guide</div>
+    <table>
+      <tr><th>Element</th><th>Spec</th></tr>
+      <tr><td>Background</td><td>Dark (#0E0E0E) or Warm Cream (#F5F3EE) — never busy stock imagery</td></tr>
+      <tr><td>Headline font</td><td>Syne 800, large, tight tracking, 1–2 lines max</td></tr>
+      <tr><td>Accent color</td><td>Burn Orange for key number or word — one accent per thumbnail</td></tr>
+      <tr><td>Revenue numbers</td><td>Always present in large Syne numerals when applicable ($57K, $9.5K)</td></tr>
+      <tr><td>Presenter</td><td>AI avatar (HeyGen) — no real face on camera</td></tr>
+      <tr><td>Text contrast</td><td>White text on dark bg, or near-black on cream — never orange text on cream</td></tr>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+
+<!-- 10 CHANNEL PROMISE APPLICATIONS -->
+<div class="section">
+  <div class="section-label">10 — Quick Reference</div>
+  <div class="section-title">Brand at a glance</div>
+
+  <div class="two-col" style="margin-bottom:1rem;">
+    <div class="card">
+      <div class="card-label">Fonts</div>
+      <div style="margin-top:0.5rem;">
+        <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:16px;color:var(--dark);margin-bottom:4px;">Syne 800 — Headlines</div>
+        <div style="font-family:'DM Sans',sans-serif;font-weight:300;font-size:14px;color:var(--muted);margin-bottom:4px;">DM Sans 300 — Body</div>
+        <div style="font-family:'Space Mono',monospace;font-weight:700;font-size:12px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;">Space Mono 700 — UI</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-label">Core Colors</div>
+      <div style="margin-top:0.5rem;display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:20px;height:20px;border-radius:4px;background:#FF4D00;"></div><span style="font-size:12px;color:var(--muted);">#FF4D00 — Burn Orange</span></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:20px;height:20px;border-radius:4px;background:#FFB800;"></div><span style="font-size:12px;color:var(--muted);">#FFB800 — Signal Yellow</span></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:20px;height:20px;border-radius:4px;background:#00C9A7;"></div><span style="font-size:12px;color:var(--muted);">#00C9A7 — Mint</span></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:20px;height:20px;border-radius:4px;background:#0E0E0E;"></div><span style="font-size:12px;color:var(--muted);">#0E0E0E — Near Black</span></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:20px;height:20px;border-radius:4px;background:#F5F3EE;border:1px solid #ddd;"></div><span style="font-size:12px;color:var(--muted);">#F5F3EE — Warm Cream</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="promise-box">
+    <div class="card-label" style="color:var(--accent);margin-bottom:6px;">One sentence to remember</div>
+    <div class="promise-text">"Real results, real proof, real system — from someone who's already done it."</div>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<div class="guide-footer">
+  <div class="guide-footer-logo">
+    <span class="logo-dot"></span>AI Savvy <span>CEO</span>
+  </div>
+  <p>Brand Guide · aisavvyceo.io · © 2026 AI Savvy CEO. All rights reserved.</p>
+  <p style="margin-top:6px;">For questions: hello@aisavvyceo.com</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZG9CSDZ9D1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZG9CSDZ9D1');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tools We Use | AI Savvy CEO</title>
+<meta name="description" content="The exact AI tool stack behind AI Savvy CEO — HeyGen, vidIQ, Submagic, CapCut, and more. Try the tools that power a real YouTube income.">
+<link rel="canonical" href="https://aisavvyceo.io/ai-tools/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap"></noscript>
+<style>
+  :root {
+    --bg: #F5F3EE;
+    --bg-2: #ECEAE3;
+    --dark: #0E0E0E;
+    --dark-2: #1A1A1A;
+    --accent: #FF4D00;
+    --accent-2: #FFB800;
+    --accent-3: #00C9A7;
+    --text: #0E0E0E;
+    --muted: #6B6860;
+    --border: rgba(14,14,14,0.12);
+    --white: #FFFFFF;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', Arial, sans-serif; font-weight: 300; line-height: 1.7; overflow-x: hidden; }
+
+  /* NAV */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 1.1rem 2.5rem; display: flex; justify-content: space-between; align-items: center; background: rgba(245,243,238,0.95); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); }
+  .nav-logo { font-family: 'Syne', Arial, sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--dark); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+  .nav-logo-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); display: inline-block; animation: blink 2s infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .nav-links { display: flex; align-items: center; gap: 1.5rem; list-style: none; flex-wrap: wrap; }
+  .nav-links a { font-size: 13px; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--dark); }
+  .nav-cta { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; padding: 9px 22px; background: var(--accent); color: var(--white) !important; text-decoration: none; border-radius: 4px; transition: all 0.2s; }
+  .nav-cta:hover { background: #e03d00; }
+  @media (max-width: 768px) { .nav-links li:not(:last-child) { display: none; } }
+
+  /* HERO */
+  .page-hero {
+    padding: 8rem 2.5rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: end;
+  }
+  .page-eyebrow { font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase; margin-bottom: 1rem; display: flex; align-items: center; gap: 10px; }
+  .page-eyebrow::before { content: ''; display: block; width: 24px; height: 2px; background: var(--accent); }
+  .page-hero h1 { font-family: 'Syne', Arial, sans-serif; font-weight: 800; font-size: clamp(2.5rem, 5vw, 4rem); color: var(--dark); line-height: 1.0; letter-spacing: -0.03em; margin-bottom: 1.25rem; }
+  .page-hero h1 span { color: var(--accent); }
+  .page-hero-desc { font-size: 1.05rem; color: var(--muted); line-height: 1.8; max-width: 480px; }
+  .hero-stat-block { display: flex; flex-direction: column; gap: 1.5rem; }
+  .stat-card { background: var(--dark); border-radius: 12px; padding: 1.5rem 2rem; }
+  .stat-num { font-family: 'Syne', Arial, sans-serif; font-weight: 800; font-size: 2.5rem; color: var(--accent); letter-spacing: -0.03em; line-height: 1; margin-bottom: 4px; }
+  .stat-label { font-family: 'Space Mono', monospace; font-size: 10px; color: rgba(255,255,255,0.4); letter-spacing: 0.1em; text-transform: uppercase; }
+  .stat-sub { font-size: 13px; color: rgba(255,255,255,0.5); margin-top: 0.4rem; }
+  @media (max-width: 900px) { .page-hero { grid-template-columns: 1fr; gap: 2.5rem; } .hero-stat-block { flex-direction: row; flex-wrap: wrap; } .stat-card { flex: 1; min-width: 140px; } }
+
+  /* CATEGORY NAV */
+  .cat-nav { max-width: 1200px; margin: 0 auto; padding: 2rem 2.5rem 0; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .cat-btn { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; padding: 8px 18px; border: 1px solid var(--border); border-radius: 20px; cursor: pointer; background: none; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; transition: all 0.2s; text-decoration: none; }
+  .cat-btn:hover, .cat-btn.active { background: var(--accent); border-color: var(--accent); color: white; }
+
+  /* TOOLS GRID */
+  .tools-section { max-width: 1200px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
+  .category-block { margin-bottom: 4rem; }
+  .category-label { font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
+  .tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .tool-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.25s;
+    text-decoration: none;
+    display: block;
+  }
+  .tool-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(255,77,0,0.1); transform: translateY(-2px); }
+  .tool-card.featured { border-color: var(--accent); background: var(--dark); }
+  .tool-card.featured::before { content: '★ WE USE THIS'; position: absolute; top: 1rem; right: 1rem; font-family: 'Space Mono', monospace; font-size: 9px; font-weight: 700; color: var(--accent); letter-spacing: 0.1em; }
+  .tool-card.featured .tool-name { color: white; }
+  .tool-card.featured .tool-desc { color: rgba(255,255,255,0.55); }
+  .tool-card.featured .tool-tag { border-color: rgba(255,77,0,0.4); color: rgba(255,77,0,0.8); }
+  .tool-top { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  .tool-emoji { font-size: 32px; flex-shrink: 0; }
+  .tool-name { font-family: 'Syne', Arial, sans-serif; font-weight: 800; font-size: 1.25rem; color: var(--dark); letter-spacing: -0.01em; }
+  .tool-tagline { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .tool-card.featured .tool-tagline { color: rgba(255,255,255,0.35); }
+  .tool-desc { font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 1.25rem; }
+  .tool-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1.25rem; }
+  .tool-tag { font-family: 'Space Mono', monospace; font-size: 9px; padding: 3px 10px; border: 1px solid var(--border); border-radius: 20px; color: var(--muted); }
+  .tool-cta { display: inline-block; font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: 0.05em; }
+  .tool-card.featured .tool-cta { color: var(--accent); }
+  .tool-card:hover .tool-cta { text-decoration: underline; }
+
+  /* PRICING OVERVIEW TABLE */
+  .pricing-table-section { background: var(--bg-2); padding: 5rem 0; border-top: 1px solid var(--border); }
+  .pricing-table-inner { max-width: 1000px; margin: 0 auto; padding: 0 2.5rem; }
+  .section-label { font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+  h2 { font-family: 'Syne', Arial, sans-serif; font-weight: 800; font-size: clamp(1.8rem, 3.5vw, 2.75rem); color: var(--dark); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.25rem; }
+  h2 em { font-style: italic; color: var(--accent); font-family: 'DM Sans', Arial, sans-serif; font-weight: 300; }
+  .lead { font-size: 1rem; color: var(--muted); max-width: 560px; line-height: 1.8; margin-bottom: 2.5rem; }
+  .cost-table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 16px rgba(0,0,0,0.06); }
+  .cost-table th { background: var(--dark); color: white; font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; padding: 14px 20px; text-align: left; }
+  .cost-table td { padding: 14px 20px; border-bottom: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+  .cost-table tr:last-child td { border-bottom: none; }
+  .cost-table .tool-cell { font-weight: 500; color: var(--dark); }
+  .cost-table .cost-total td { background: var(--bg-2); font-weight: 500; color: var(--dark); border-top: 2px solid var(--accent); }
+  .cost-free { display: inline-block; font-family: 'Space Mono', monospace; font-size: 10px; padding: 2px 8px; background: rgba(0,201,167,0.1); color: var(--accent-3); border-radius: 20px; font-weight: 700; }
+
+  /* CTA BANNER */
+  .cta-banner { background: var(--accent); padding: 4rem 2.5rem; text-align: center; }
+  .cta-banner h2 { color: white; margin-bottom: 0.75rem; }
+  .cta-banner p { color: rgba(255,255,255,0.75); margin-bottom: 2rem; font-size: 1rem; }
+  .btn-cta { display: inline-block; padding: 16px 40px; background: var(--dark); color: white; font-family: 'Space Mono', monospace; font-size: 13px; font-weight: 700; text-decoration: none; border-radius: 4px; letter-spacing: 0.04em; transition: all 0.2s; }
+  .btn-cta:hover { background: #111; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+
+  /* FOOTER */
+  footer { background: var(--dark-2); padding: 3rem 2rem 2rem; }
+  .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 2rem; }
+  .footer-logo { font-family: 'Syne', Arial, sans-serif; font-weight: 800; font-size: 1.2rem; color: white; margin-bottom: 0.75rem; }
+  .footer-logo span { color: var(--accent); }
+  .footer-desc { color: rgba(255,255,255,0.4); font-size: 13px; max-width: 280px; line-height: 1.6; }
+  .footer-col h4 { font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.15em; color: rgba(255,255,255,0.4); text-transform: uppercase; margin-bottom: 1rem; }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.5rem; }
+  .footer-col ul li a { color: rgba(255,255,255,0.4); font-size: 13px; text-decoration: none; transition: color 0.2s; }
+  .footer-col ul li a:hover { color: white; }
+  .footer-bottom { max-width: 1200px; margin: 0 auto; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+  .footer-bottom p { color: rgba(255,255,255,0.3); font-size: 12px; }
+  .footer-legal a { color: rgba(255,255,255,0.3); font-size: 12px; text-decoration: none; }
+  .footer-legal a:hover { color: white; }
+  @media (max-width: 900px) { .tools-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 768px) { .footer-inner { grid-template-columns: 1fr; gap: 2rem; } .cost-table { font-size: 13px; } .cost-table td, .cost-table th { padding: 10px 14px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo"><span class="nav-logo-dot"></span>AI Savvy CEO</a>
+  <ul class="nav-links">
+    <li><a href="/#channel">Channel</a></li>
+    <li><a href="/#courses">Courses</a></li>
+    <li><a href="/ai-tools/">Tools</a></li>
+    <li><a href="/#newsletter">Newsletter</a></li>
+    <li><a href="/#courses" class="nav-cta">Get the Course →</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="page-hero">
+  <div>
+    <div class="page-eyebrow">The AI Stack</div>
+    <h1>Tools that actually <span>make money.</span></h1>
+    <p class="page-hero-desc">Every tool on this page is part of the real workflow behind AI Savvy CEO. No fluff, no paid placements — just what we use to produce the channel, grow subscribers, and earn income with AI. Some links are affiliate links — we only recommend what we use.</p>
+  </div>
+  <div class="hero-stat-block">
+    <div class="stat-card">
+      <div class="stat-num">$9,835</div>
+      <div class="stat-label">Month one ad revenue</div>
+      <div class="stat-sub">Built with these exact tools</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">~$120/mo</div>
+      <div class="stat-label">Full stack cost</div>
+      <div class="stat-sub">Recouped in first affiliate commission</div>
+    </div>
+  </div>
+</div>
+
+<!-- CATEGORY NAV -->
+<div class="cat-nav">
+  <a href="#video-creation" class="cat-btn active">Video Creation</a>
+  <a href="#research-growth" class="cat-btn">Research &amp; Growth</a>
+  <a href="#editing-captions" class="cat-btn">Editing &amp; Captions</a>
+  <a href="#scripting" class="cat-btn">Scripting &amp; AI Writing</a>
+</div>
+
+<!-- TOOLS SECTIONS -->
+<div class="tools-section">
+
+  <!-- VIDEO CREATION -->
+  <div class="category-block" id="video-creation">
+    <div class="category-label">Video Creation</div>
+    <div class="tools-grid">
+      <a href="https://www.heygen.com/?sid=rewardful&utm_content=creator&utm_medium=influencera&via=timothy-george" target="_blank" rel="sponsored noopener" class="tool-card featured">
+        <div class="tool-top">
+          <span class="tool-emoji">🎭</span>
+          <div>
+            <div class="tool-name">HeyGen</div>
+            <div class="tool-tagline">AI Avatar Video Platform</div>
+          </div>
+        </div>
+        <p class="tool-desc">The core of the entire operation. HeyGen lets you create a photorealistic AI avatar of yourself — trained to your voice and appearance — that produces videos without you ever sitting in front of a camera. Every video on this channel was made with HeyGen.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">AI Avatar</span>
+          <span class="tool-tag">Faceless Video</span>
+          <span class="tool-tag">Voice Cloning</span>
+          <span class="tool-tag">No Camera Needed</span>
+        </div>
+        <div class="tool-cta">Try HeyGen free →</div>
+      </a>
+      <a href="https://capcutaffiliateprogram.pxf.io/NGzd5v" target="_blank" rel="sponsored noopener" class="tool-card">
+        <div class="tool-top">
+          <span class="tool-emoji">🎬</span>
+          <div>
+            <div class="tool-name">CapCut</div>
+            <div class="tool-tagline">AI Video Editor</div>
+          </div>
+        </div>
+        <p class="tool-desc">After HeyGen renders your video, CapCut handles the final polish — music, B-roll, text overlays, color correction, and export. Free tier is genuinely powerful. Most videos on this channel are finished in CapCut in under 20 minutes.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Video Editing</span>
+          <span class="tool-tag">Free Tier</span>
+          <span class="tool-tag">AI Auto-Cut</span>
+          <span class="tool-tag">Templates</span>
+        </div>
+        <div class="tool-cta">Try CapCut free →</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- RESEARCH & GROWTH -->
+  <div class="category-block" id="research-growth">
+    <div class="category-label">Research &amp; Growth</div>
+    <div class="tools-grid">
+      <a href="https://vidiq.com/TimTalksFinance/" target="_blank" rel="sponsored noopener" class="tool-card featured">
+        <div class="tool-top">
+          <span class="tool-emoji">📊</span>
+          <div>
+            <div class="tool-name">vidIQ</div>
+            <div class="tool-tagline">YouTube Research &amp; Analytics</div>
+          </div>
+        </div>
+        <p class="tool-desc">vidIQ is how we find winning topics before recording a single word. Keyword research, competitor analysis, trending topic alerts, and daily video ideas — all tuned to your specific niche. We use the paid tier daily. The free tier is enough to get started.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Keyword Research</span>
+          <span class="tool-tag">Competitor Analysis</span>
+          <span class="tool-tag">Topic Ideas</span>
+          <span class="tool-tag">SEO Score</span>
+        </div>
+        <div class="tool-cta">Try vidIQ free →</div>
+      </a>
+      <a href="https://youtube.com/@AISavvyCEO" target="_blank" rel="noopener" class="tool-card">
+        <div class="tool-top">
+          <span class="tool-emoji">📺</span>
+          <div>
+            <div class="tool-name">YouTube Studio</div>
+            <div class="tool-tagline">Free · Built-In Analytics</div>
+          </div>
+        </div>
+        <p class="tool-desc">Don't overlook what's already inside YouTube Studio — click-through rate, audience retention graphs, traffic source breakdowns, and revenue reports. We review Studio analytics every week to find what's working and double down on it.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Free</span>
+          <span class="tool-tag">CTR Tracking</span>
+          <span class="tool-tag">Retention Data</span>
+          <span class="tool-tag">Revenue Reports</span>
+        </div>
+        <div class="tool-cta">Open YouTube Studio →</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- EDITING & CAPTIONS -->
+  <div class="category-block" id="editing-captions">
+    <div class="category-label">Editing &amp; Captions</div>
+    <div class="tools-grid">
+      <a href="https://submagic.co/?via=timothy12" target="_blank" rel="sponsored noopener" class="tool-card featured">
+        <div class="tool-top">
+          <span class="tool-emoji">✏️</span>
+          <div>
+            <div class="tool-name">Submagic</div>
+            <div class="tool-tagline">AI Captions &amp; Shorts Creation</div>
+          </div>
+        </div>
+        <p class="tool-desc">Submagic auto-captions your videos with animated word-by-word highlighting that actually boosts watch time. It also cuts your long-form video into Shorts automatically — doubling your content output from a single recording. The quality is genuinely better than doing it manually.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Auto-Captions</span>
+          <span class="tool-tag">Shorts Clips</span>
+          <span class="tool-tag">Animated Text</span>
+          <span class="tool-tag">Watch Time</span>
+        </div>
+        <div class="tool-cta">Try Submagic free →</div>
+      </a>
+      <div class="tool-card" style="background: var(--bg-2); border-style: dashed;">
+        <div class="tool-top">
+          <span class="tool-emoji">🔮</span>
+          <div>
+            <div class="tool-name">More Coming</div>
+            <div class="tool-tagline">Tools We're Currently Testing</div>
+          </div>
+        </div>
+        <p class="tool-desc">We're always testing new AI editing and automation tools. When we find something that actually improves the workflow, we add it here. Subscribe to the newsletter to get notified when new tools are added to the stack.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">In Testing</span>
+          <span class="tool-tag">Coming Soon</span>
+        </div>
+        <a href="/#newsletter" class="tool-cta">Join newsletter to stay updated →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTING -->
+  <div class="category-block" id="scripting">
+    <div class="category-label">Scripting &amp; AI Writing</div>
+    <div class="tools-grid">
+      <a href="https://claude.ai" target="_blank" rel="noopener" class="tool-card">
+        <div class="tool-top">
+          <span class="tool-emoji">🧠</span>
+          <div>
+            <div class="tool-name">Claude (Anthropic)</div>
+            <div class="tool-tagline">AI Script Writing</div>
+          </div>
+        </div>
+        <p class="tool-desc">We use Claude to draft video scripts — feeding it our niche, the target keyword, and the hook angle. The output is a structured, teleprompter-ready script in under 5 minutes. We always rewrite in our own voice, but Claude does the heavy lifting on structure and research.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Script Writing</span>
+          <span class="tool-tag">Research</span>
+          <span class="tool-tag">Editing Help</span>
+          <span class="tool-tag">Free Tier Available</span>
+        </div>
+        <div class="tool-cta">Try Claude free →</div>
+      </a>
+      <a href="https://chatgpt.com" target="_blank" rel="noopener" class="tool-card">
+        <div class="tool-top">
+          <span class="tool-emoji">💬</span>
+          <div>
+            <div class="tool-name">ChatGPT</div>
+            <div class="tool-tagline">AI Research &amp; Ideation</div>
+          </div>
+        </div>
+        <p class="tool-desc">ChatGPT is useful for rapid brainstorming — generating 20 title ideas in 30 seconds, checking what questions people are asking about a topic, or building out a content calendar for the month. We use it alongside Claude depending on the task.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Title Ideas</span>
+          <span class="tool-tag">Content Calendar</span>
+          <span class="tool-tag">Brainstorming</span>
+          <span class="tool-tag">Free Tier Available</span>
+        </div>
+        <div class="tool-cta">Try ChatGPT free →</div>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<!-- COST TABLE -->
+<div class="pricing-table-section">
+  <div class="pricing-table-inner">
+    <div class="section-label">What it costs to run this</div>
+    <h2>The full stack for<br><em>under $150/month.</em></h2>
+    <p class="lead">Here's what the AI Channel Blueprint tool stack costs at entry-level paid tiers. Most students recoup this in affiliate commissions within their first 60 days.</p>
+    <table class="cost-table">
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>What You Need</th>
+          <th>Monthly Cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="tool-cell">HeyGen</td>
+          <td>Creator plan (60 credits/mo)</td>
+          <td>$29/mo</td>
+        </tr>
+        <tr>
+          <td class="tool-cell">vidIQ</td>
+          <td>Basic paid tier</td>
+          <td>$10–$25/mo</td>
+        </tr>
+        <tr>
+          <td class="tool-cell">Submagic</td>
+          <td>Starter plan</td>
+          <td>$20/mo</td>
+        </tr>
+        <tr>
+          <td class="tool-cell">CapCut</td>
+          <td>Free tier (fully usable)</td>
+          <td><span class="cost-free">FREE</span></td>
+        </tr>
+        <tr>
+          <td class="tool-cell">Claude / ChatGPT</td>
+          <td>Free tier (sufficient to start)</td>
+          <td><span class="cost-free">FREE</span></td>
+        </tr>
+        <tr class="cost-total">
+          <td><strong>Total (entry level)</strong></td>
+          <td>Everything you need to launch</td>
+          <td><strong>~$60–$80/mo</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:1rem; font-size:13px; color:var(--muted);">* Prices reflect approximate 2026 entry-level plans. Always check current pricing at each platform.</p>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-banner">
+  <h2 style="color:white; letter-spacing:-0.02em;">Want to learn how to use all of this?</h2>
+  <p>The AI Channel Blueprint walks you through the exact workflow — niche selection, avatar setup, scripting, editing, SEO, and monetization. Step by step.</p>
+  <a href="/ai-channel-blueprint/" class="btn-cta">See the Course →</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">AI Savvy <span>CEO</span></div>
+      <p class="footer-desc">The YouTube channel and course platform for entrepreneurs building real income streams with AI.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="/#channel">The Channel</a></li>
+        <li><a href="/#courses">Courses</a></li>
+        <li><a href="/ai-channel-blueprint/">AI Channel Blueprint</a></li>
+        <li><a href="/ai-tools/">AI Tools</a></li>
+        <li><a href="/#newsletter">Newsletter</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Service</a></li>
+        <li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li>
+        <li><a href="/cookie-policy/">Cookie Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 AI Savvy CEO. For educational purposes only. Some links are affiliate links — <a href="/affiliate-disclosure/" style="color:rgba(255,255,255,0.4);">see disclosure</a>.</p>
+    <div class="footer-legal">
+      <a href="/privacy-policy/">Privacy</a> &nbsp;·&nbsp;
+      <a href="/terms/">Terms</a> &nbsp;·&nbsp;
+      <a href="/affiliate-disclosure/">Affiliates</a> &nbsp;·&nbsp;
+      <a href="/cookie-policy/">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
